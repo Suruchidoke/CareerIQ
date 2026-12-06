@@ -1,0 +1,23 @@
+JORDAN PATEL (SAMPLE RESUME)
+Austin, TX | demo.applicant@example.com
+
+SUMMARY
+Detail-oriented Computer Science graduate with hands-on academic and internship experience in SQL, Python programming, Pandas, Data Visualization, and exploratory data analysis. Seeking an entry-level Data Analyst role.
+
+EDUCATION
+B.S. in Computer Science, State University (2022 - 2026)
+Relevant Coursework: Database Systems, Applied Statistics, Data Structures, Data Mining
+
+EXPERIENCE
+Data Analytics Intern, Northstar Retail Group (Summer 2025)
+- Wrote SQL queries in PostgreSQL to clean 120,000+ transaction rows and build weekly retention cohorts.
+- Automated weekly KPI reporting using Python, Pandas, and Excel pivot tables, reducing manual prep by 4 hours/week.
+- Built interactive sales dashboards in Tableau for regional managers.
+
+PROJECTS
+Customer Churn Exploratory Analysis
+- Performed data cleaning, EDA, and hypothesis testing in Python (Pandas, NumPy, Matplotlib).
+- Built a baseline logistic regression model with scikit-learn and documented precision/recall tradeoffs.
+
+SKILLS
+Python, SQL, PostgreSQL, Pandas, NumPy, Excel, Tableau, Data Cleaning, Statistics, Git

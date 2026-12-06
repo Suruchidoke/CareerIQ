@@ -1,0 +1,68 @@
+[
+  {
+    "id": "sample-da-01",
+    "title": "Junior Data Analyst",
+    "company": "Northstar Retail (Sample Posting)",
+    "location": "Austin, TX / Hybrid",
+    "experience_level": "Entry-Level (0-2 yrs)",
+    "salary_note": "$68,000 - $88,000 (Illustrative Sample)",
+    "source": "CareerIQ Sample Job Library",
+    "is_sample": true,
+    "description": "We are hiring a Junior Data Analyst to support our Merchandising and Growth teams. Responsibilities include writing clean SQL queries (JOINs, CTEs, window functions) in PostgreSQL, cleaning and analyzing customer transaction datasets using Python and Pandas, building weekly KPI dashboards in Tableau or Power BI, and applying Statistics (hypothesis testing and cohort retention) to evaluate promotions. Strong Communication & Storytelling skills and Git familiarity are valued."
+  },
+  {
+    "id": "sample-ds-01",
+    "title": "Associate Data Scientist",
+    "company": "FinPulse Labs (Sample Posting)",
+    "location": "New York, NY / Hybrid",
+    "experience_level": "1-3 yrs",
+    "salary_note": "$105,000 - $138,000 (Illustrative Sample)",
+    "source": "CareerIQ Sample Job Library",
+    "is_sample": true,
+    "description": "Join FinPulse Labs as an Associate Data Scientist building churn and credit risk models. Required skills: Python, SQL, Pandas, NumPy, scikit-learn, Machine Learning (classification, cross-validation, ROC-AUC), Feature Engineering, and Statistics (A/B testing and confidence intervals). You will partner with product managers using strong Data Visualization and Communication & Storytelling."
+  },
+  {
+    "id": "sample-mle-01",
+    "title": "Machine Learning Engineer",
+    "company": "CloudScale AI (Sample Posting)",
+    "location": "Remote (US)",
+    "experience_level": "2-4 yrs",
+    "salary_note": "$130,000 - $175,000 (Illustrative Sample)",
+    "source": "CareerIQ Sample Job Library",
+    "is_sample": true,
+    "description": "CloudScale AI is looking for an ML Engineer to productionize NLP and recommendation services. Core requirements: production Python, PyTorch, scikit-learn, Machine Learning, FastAPI for model serving, Docker containerization, MLOps (model monitoring and experiment tracking), Cloud Platforms (AWS/GCP/Azure), Automated Testing with pytest, and Git."
+  },
+  {
+    "id": "sample-ba-01",
+    "title": "Business Analyst — Product Operations",
+    "company": "BrightPath Health (Sample Posting)",
+    "location": "Chicago, IL / Hybrid",
+    "experience_level": "Entry to Mid-Level",
+    "salary_note": "$70,000 - $95,000 (Illustrative Sample)",
+    "source": "CareerIQ Sample Job Library",
+    "is_sample": true,
+    "description": "Partner with clinical operations and engineering to define KPIs and streamline patient onboarding. Requirements: Business Analysis (requirements gathering, stakeholder management), advanced Excel (pivot tables, modeling), SQL for ad-hoc extraction, Power BI or Tableau dashboards, Product Analytics (funnel and conversion analysis), and Communication & Storytelling."
+  },
+  {
+    "id": "sample-de-01",
+    "title": "Data Engineer",
+    "company": "StreamGrid Commerce (Sample Posting)",
+    "location": "Seattle, WA / Hybrid",
+    "experience_level": "2-4 yrs",
+    "salary_note": "$115,000 - $155,000 (Illustrative Sample)",
+    "source": "CareerIQ Sample Job Library",
+    "is_sample": true,
+    "description": "Build reliable data pipelines powering company-wide analytics. Required skills: SQL, Python, ETL & Data Pipelines (Airflow, dbt), Data Warehousing (dimensional modeling, Snowflake or BigQuery), PostgreSQL, Apache Spark / PySpark, Cloud Platforms (AWS/GCP/Azure), Docker, and Git."
+  },
+  {
+    "id": "sample-swe-01",
+    "title": "Full-Stack Software Developer",
+    "company": "LaunchPad SaaS (Sample Posting)",
+    "location": "Remote",
+    "experience_level": "Entry to Mid-Level",
+    "salary_note": "$95,000 - $140,000 (Illustrative Sample)",
+    "source": "CareerIQ Sample Job Library",
+    "is_sample": true,
+    "description": "Build modern customer-facing SaaS workflows with TypeScript, React, HTML & CSS, and Python FastAPI APIs backed by PostgreSQL and SQL. Strong habits in Automated Testing (pytest, Jest), Git, System Design, Data Structures & Algorithms, and Docker."
+  }
+]
