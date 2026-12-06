@@ -110,3 +110,4 @@ Real user registrations (`is_demo=False`) are stored completely separately from 
   - `ADZUNA_APP_ID` / `ADZUNA_APP_KEY` (optional external job listings integration if added later)
   - `BLS_API_KEY` (optional US Bureau of Labor Statistics API key)
 - **Monetization**: All core features are free; no payment gateway or ads are active in this release.
+"# CareerIQ" 
