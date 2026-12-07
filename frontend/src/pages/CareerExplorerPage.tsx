@@ -11,6 +11,7 @@ import { LoadingSkeleton } from "../components/ui/LoadingSkeleton";
 
 export const CareerExplorerPage: React.FC = () => {
   const [roles, setRoles] = useState<CareerRole[]>([]);
+  const [categoryFilter, setCategoryFilter] = useState<string>("All");
   const [selected, setSelected] = useState<CareerRole | null>(null);
   const [compareSlugs, setCompareSlugs] = useState<string[]>([]);
   const [comparison, setComparison] = useState<{
@@ -92,6 +93,30 @@ export const CareerExplorerPage: React.FC = () => {
 
       {error && <Alert variant="error">{error}</Alert>}
 
+      {/* Sector Filter Pills */}
+      <div className="flex flex-wrap gap-2">
+        {["All", ...Array.from(new Set(roles.map((r) => r.category)))].map((cat) => (
+          <button
+            key={cat}
+            type="button"
+            onClick={() => {
+              setCategoryFilter(cat);
+              const nextList = cat === "All" ? roles : roles.filter((r) => r.category === cat);
+              if (nextList.length > 0 && (!selected || (cat !== "All" && selected.category !== cat))) {
+                setSelected(nextList[0]);
+              }
+            }}
+            className={`rounded-xl border px-3.5 py-1.5 text-sm font-semibold transition-colors ${
+              categoryFilter === cat
+                ? "border-[#0B1324] bg-[#0B1324] text-white"
+                : "border-slate-200 bg-white text-slate-700 hover:bg-slate-50"
+            }`}
+          >
+            {cat}
+          </button>
+        ))}
+      </div>
+
       {/* Comparison Panel */}
       {comparison && (
         <Card className="border-indigo-200 bg-indigo-50/20">
@@ -145,7 +170,7 @@ export const CareerExplorerPage: React.FC = () => {
       <div className="grid gap-6 lg:grid-cols-3">
         {/* Role List */}
         <div className="space-y-3 lg:col-span-1">
-          {roles.map((role) => {
+          {(categoryFilter === "All" ? roles : roles.filter((r) => r.category === categoryFilter)).map((role) => {
             const isSelected = selected?.slug === role.slug;
             const inCompare = compareSlugs.includes(role.slug);
             return (

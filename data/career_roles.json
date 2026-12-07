@@ -1,0 +1,645 @@
+[
+  {
+    "slug": "data-analyst",
+    "title": "Data Analyst",
+    "category": "Analytics & BI",
+    "description": "Transforms raw operational and product data into reliable metrics, dashboards, and clear recommendations for business stakeholders.",
+    "prerequisites": [
+      "Comfort with tabular spreadsheets and basic algebra",
+      "Foundational understanding of descriptive statistics",
+      "Curiosity for turning ambiguous questions into measurable queries"
+    ],
+    "core_skills": [
+      {"name": "SQL", "category": "Data & Databases", "importance": "Core", "weight": 1.6},
+      {"name": "Excel", "category": "Analytics & BI", "importance": "Core", "weight": 1.3},
+      {"name": "Python", "category": "Programming", "importance": "Important", "weight": 1.2},
+      {"name": "Pandas", "category": "Data Science", "importance": "Important", "weight": 1.2},
+      {"name": "Data Visualization", "category": "Analytics & BI", "importance": "Core", "weight": 1.4},
+      {"name": "Tableau", "category": "Analytics & BI", "importance": "Important", "weight": 1.1},
+      {"name": "Power BI", "category": "Analytics & BI", "importance": "Important", "weight": 1.1},
+      {"name": "Statistics", "category": "Mathematics & Analytics", "importance": "Core", "weight": 1.3},
+      {"name": "Data Cleaning", "category": "Data Science", "importance": "Core", "weight": 1.3},
+      {"name": "Communication & Storytelling", "category": "Professional Skills", "importance": "Core", "weight": 1.3}
+    ],
+    "recommended_projects": [
+      "E-commerce funnel & customer retention cohort analysis in SQL + Tableau",
+      "Public transit or housing affordability exploratory analysis using Python & Pandas",
+      "Automated weekly executive KPI dashboard with anomaly callouts"
+    ],
+    "progression_next": ["Senior Data Analyst", "Product Analyst", "Analytics Engineer", "Data Scientist"],
+    "typical_entry_level": "Entry-Level / New Grad Friendly",
+    "salary_note": "Sample US benchmark: $68,000 - $108,000 (varies by city and seniority)"
+  },
+  {
+    "slug": "product-analyst",
+    "title": "Product Analyst",
+    "category": "Analytics & BI",
+    "description": "Partners with Product Managers and Designers to measure feature adoption, retention cohorts, conversion funnels, and A/B experiments.",
+    "prerequisites": [
+      "Fluency in SQL joins, CTEs, and event-level user tables",
+      "Understanding of hypothesis testing and product funnels",
+      "Clear communication with product & engineering teams"
+    ],
+    "core_skills": [
+      {"name": "SQL", "category": "Data & Databases", "importance": "Core", "weight": 1.6},
+      {"name": "Product Analytics", "category": "Analytics & BI", "importance": "Core", "weight": 1.6},
+      {"name": "Statistics", "category": "Mathematics & Analytics", "importance": "Core", "weight": 1.5},
+      {"name": "Python", "category": "Programming", "importance": "Important", "weight": 1.2},
+      {"name": "Pandas", "category": "Data Science", "importance": "Important", "weight": 1.2},
+      {"name": "Data Visualization", "category": "Analytics & BI", "importance": "Core", "weight": 1.3},
+      {"name": "Tableau", "category": "Analytics & BI", "importance": "Important", "weight": 1.1},
+      {"name": "Communication & Storytelling", "category": "Professional Skills", "importance": "Core", "weight": 1.4}
+    ],
+    "recommended_projects": [
+      "SaaS onboarding funnel & Day-7/Day-30 retention cohort SQL analysis",
+      "Simulated pricing-page A/B experiment readout with sample size & power calculations",
+      "Product North Star KPI tree and self-serve stakeholder dashboard"
+    ],
+    "progression_next": ["Senior Product Analyst", "Product Manager", "Growth Data Scientist"],
+    "typical_entry_level": "Entry to Mid-Level",
+    "salary_note": "Sample US benchmark: $82,000 - $132,000 (varies by city and seniority)"
+  },
+  {
+    "slug": "data-scientist",
+    "title": "Data Scientist",
+    "category": "Data Science & ML",
+    "description": "Applies statistical inference, experimentation, and machine learning to forecast outcomes, personalize products, and solve complex analytical problems.",
+    "prerequisites": [
+      "Strong fluency in Python and SQL data workflows",
+      "Probability, hypothesis testing, and linear algebra foundations",
+      "Ability to frame business problems as measurable experiments or models"
+    ],
+    "core_skills": [
+      {"name": "Python", "category": "Programming", "importance": "Core", "weight": 1.6},
+      {"name": "SQL", "category": "Data & Databases", "importance": "Core", "weight": 1.4},
+      {"name": "Machine Learning", "category": "Machine Learning", "importance": "Core", "weight": 1.6},
+      {"name": "Statistics", "category": "Mathematics & Analytics", "importance": "Core", "weight": 1.6},
+      {"name": "Pandas", "category": "Data Science", "importance": "Core", "weight": 1.3},
+      {"name": "NumPy", "category": "Data Science", "importance": "Important", "weight": 1.2},
+      {"name": "scikit-learn", "category": "Machine Learning", "importance": "Core", "weight": 1.4},
+      {"name": "Feature Engineering", "category": "Machine Learning", "importance": "Important", "weight": 1.3},
+      {"name": "Data Visualization", "category": "Analytics & BI", "importance": "Important", "weight": 1.1},
+      {"name": "Communication & Storytelling", "category": "Professional Skills", "importance": "Important", "weight": 1.2}
+    ],
+    "recommended_projects": [
+      "Customer churn prediction with cost-sensitive threshold tuning and feature attribution",
+      "End-to-end A/B test power calculator and simulated experiment readout",
+      "Demand forecasting pipeline comparing baseline regression against gradient boosting"
+    ],
+    "progression_next": ["Senior Data Scientist", "ML Engineer", "Applied Scientist", "Data Science Manager"],
+    "typical_entry_level": "Junior to Mid-Level",
+    "salary_note": "Sample US benchmark: $105,000 - $162,000 (varies by city and seniority)"
+  },
+  {
+    "slug": "ml-engineer",
+    "title": "ML Engineer",
+    "category": "Machine Learning & AI",
+    "description": "Designs, trains, optimizes, and productionizes machine learning systems at scale with strong software engineering and MLOps rigor.",
+    "prerequisites": [
+      "Production Python software engineering habits (testing, packaging, Git)",
+      "Solid understanding of ML training, evaluation, and data leakage",
+      "Comfort with Linux, APIs, and containerized services"
+    ],
+    "core_skills": [
+      {"name": "Python", "category": "Programming", "importance": "Core", "weight": 1.6},
+      {"name": "Machine Learning", "category": "Machine Learning", "importance": "Core", "weight": 1.6},
+      {"name": "PyTorch", "category": "Machine Learning", "importance": "Core", "weight": 1.4},
+      {"name": "scikit-learn", "category": "Machine Learning", "importance": "Important", "weight": 1.3},
+      {"name": "MLOps", "category": "Machine Learning", "importance": "Core", "weight": 1.5},
+      {"name": "Docker", "category": "Cloud & DevOps", "importance": "Core", "weight": 1.4},
+      {"name": "FastAPI", "category": "Backend & APIs", "importance": "Important", "weight": 1.3},
+      {"name": "Cloud Platforms (AWS/GCP/Azure)", "category": "Cloud & DevOps", "importance": "Core", "weight": 1.4},
+      {"name": "Automated Testing", "category": "Security & Quality", "importance": "Important", "weight": 1.2},
+      {"name": "Git", "category": "Software Engineering", "importance": "Core", "weight": 1.1}
+    ],
+    "recommended_projects": [
+      "Containerized FastAPI model-serving API with latency benchmarks and automated tests",
+      "Fine-tuned NLP text classification pipeline with experiment versioning and drift checks",
+      "Batch + real-time feature pipeline deployed with Docker Compose"
+    ],
+    "progression_next": ["Senior ML Engineer", "Staff AI Systems Architect", "MLOps Lead"],
+    "typical_entry_level": "Mid-Level (or SWE/DS transition)",
+    "salary_note": "Sample US benchmark: $125,000 - $190,000 (varies by city and seniority)"
+  },
+  {
+    "slug": "ai-llm-engineer",
+    "title": "AI / LLM Engineer",
+    "category": "Machine Learning & AI",
+    "description": "Builds reliable LLM-powered applications, retrieval-augmented generation (RAG) pipelines, evaluation harnesses, and low-latency inference services.",
+    "prerequisites": [
+      "Strong Python and asynchronous API development skills",
+      "Familiarity with embeddings, NLP, and vector/hybrid search",
+      "Discipline in building automated evaluation benchmarks"
+    ],
+    "core_skills": [
+      {"name": "Python", "category": "Programming", "importance": "Core", "weight": 1.6},
+      {"name": "LLMs & RAG", "category": "Machine Learning", "importance": "Core", "weight": 1.7},
+      {"name": "Natural Language Processing", "category": "Machine Learning", "importance": "Core", "weight": 1.5},
+      {"name": "FastAPI", "category": "Backend & APIs", "importance": "Core", "weight": 1.4},
+      {"name": "PostgreSQL", "category": "Data & Databases", "importance": "Important", "weight": 1.2},
+      {"name": "Docker", "category": "Cloud & DevOps", "importance": "Important", "weight": 1.3},
+      {"name": "Automated Testing", "category": "Security & Quality", "importance": "Core", "weight": 1.3},
+      {"name": "Cloud Platforms (AWS/GCP/Azure)", "category": "Cloud & DevOps", "importance": "Important", "weight": 1.2},
+      {"name": "MLOps", "category": "Machine Learning", "importance": "Important", "weight": 1.3}
+    ],
+    "recommended_projects": [
+      "Hybrid keyword + semantic RAG search service with citation verification and eval suite",
+      "Structured extraction API converting technical PDFs into validated JSON schemas",
+      "Prompt/model regression benchmark tracking latency, cost, and accuracy"
+    ],
+    "progression_next": ["Senior AI Engineer", "Principal Applied AI Architect", "ML Platform Lead"],
+    "typical_entry_level": "Junior to Mid-Level",
+    "salary_note": "Sample US benchmark: $128,000 - $195,000 (varies by city and seniority)"
+  },
+  {
+    "slug": "business-analyst",
+    "title": "Business Analyst",
+    "category": "Business & Product",
+    "description": "Bridges business strategy and technical teams by eliciting requirements, defining KPIs, analyzing operational workflows, and guiding decisions.",
+    "prerequisites": [
+      "Clear written and verbal communication skills",
+      "Fluency in spreadsheets and structured problem decomposition",
+      "Basic familiarity with relational data and KPI reporting"
+    ],
+    "core_skills": [
+      {"name": "Business Analysis", "category": "Business & Product", "importance": "Core", "weight": 1.6},
+      {"name": "Excel", "category": "Analytics & BI", "importance": "Core", "weight": 1.5},
+      {"name": "SQL", "category": "Data & Databases", "importance": "Core", "weight": 1.4},
+      {"name": "Power BI", "category": "Analytics & BI", "importance": "Important", "weight": 1.2},
+      {"name": "Tableau", "category": "Analytics & BI", "importance": "Important", "weight": 1.1},
+      {"name": "Communication & Storytelling", "category": "Professional Skills", "importance": "Core", "weight": 1.5},
+      {"name": "Product Analytics", "category": "Analytics & BI", "importance": "Important", "weight": 1.2},
+      {"name": "Agile & Product Delivery", "category": "Business & Product", "importance": "Important", "weight": 1.1}
+    ],
+    "recommended_projects": [
+      "SaaS onboarding conversion teardown with KPI tree and stakeholder action plan",
+      "Supply-chain cost variance workbook in Excel + Power BI",
+      "Product requirements & ROI case study for a checkout improvement"
+    ],
+    "progression_next": ["Senior Business Analyst", "Product Manager", "Strategy & Operations Lead"],
+    "typical_entry_level": "Entry-Level / New Grad Friendly",
+    "salary_note": "Sample US benchmark: $65,000 - $102,000 (varies by city and seniority)"
+  },
+  {
+    "slug": "data-engineer",
+    "title": "Data Engineer",
+    "category": "Data Engineering",
+    "description": "Builds dependable ingestion pipelines, cloud data warehouses, and distributed data transformations that power analytics and ML teams.",
+    "prerequisites": [
+      "Strong SQL and Python scripting skills",
+      "Understanding of relational schemas, indexing, and file formats",
+      "Familiarity with command-line workflows and version control"
+    ],
+    "core_skills": [
+      {"name": "SQL", "category": "Data & Databases", "importance": "Core", "weight": 1.6},
+      {"name": "Python", "category": "Programming", "importance": "Core", "weight": 1.5},
+      {"name": "ETL & Data Pipelines", "category": "Data Engineering", "importance": "Core", "weight": 1.6},
+      {"name": "Data Warehousing", "category": "Data Engineering", "importance": "Core", "weight": 1.5},
+      {"name": "PostgreSQL", "category": "Data & Databases", "importance": "Important", "weight": 1.3},
+      {"name": "Apache Spark", "category": "Data Engineering", "importance": "Important", "weight": 1.3},
+      {"name": "Apache Kafka", "category": "Data Engineering", "importance": "Beneficial", "weight": 1.1},
+      {"name": "Cloud Platforms (AWS/GCP/Azure)", "category": "Cloud & DevOps", "importance": "Core", "weight": 1.4},
+      {"name": "Docker", "category": "Cloud & DevOps", "importance": "Important", "weight": 1.2},
+      {"name": "Git", "category": "Software Engineering", "importance": "Core", "weight": 1.1}
+    ],
+    "recommended_projects": [
+      "Incremental ELT pipeline loading public API data into a star-schema PostgreSQL warehouse",
+      "PySpark log aggregation benchmark comparing partitioning strategies",
+      "Data quality validation suite checking null rates, freshness, and schema drift"
+    ],
+    "progression_next": ["Senior Data Engineer", "Data Platform Architect", "Analytics Engineering Lead"],
+    "typical_entry_level": "Junior to Mid-Level",
+    "salary_note": "Sample US benchmark: $110,000 - $168,000 (varies by city and seniority)"
+  },
+  {
+    "slug": "analytics-engineer",
+    "title": "Analytics Engineer",
+    "category": "Data Engineering",
+    "description": "Applies software engineering best practices—version control, testing, and modular SQL modeling—to transform raw warehouse data into trusted analytics datasets.",
+    "prerequisites": [
+      "Strong SQL modeling skills (CTEs, window functions, joins)",
+      "Familiarity with Git workflows and data testing",
+      "Understanding of how business teams consume BI metrics"
+    ],
+    "core_skills": [
+      {"name": "SQL", "category": "Data & Databases", "importance": "Core", "weight": 1.7},
+      {"name": "dbt", "category": "Data Engineering", "importance": "Core", "weight": 1.6},
+      {"name": "Data Warehousing", "category": "Data Engineering", "importance": "Core", "weight": 1.6},
+      {"name": "ETL & Data Pipelines", "category": "Data Engineering", "importance": "Core", "weight": 1.4},
+      {"name": "Git", "category": "Software Engineering", "importance": "Core", "weight": 1.3},
+      {"name": "Python", "category": "Programming", "importance": "Important", "weight": 1.2},
+      {"name": "Looker", "category": "Analytics & BI", "importance": "Important", "weight": 1.1},
+      {"name": "CI/CD", "category": "Cloud & DevOps", "importance": "Important", "weight": 1.1}
+    ],
+    "recommended_projects": [
+      "Modular dbt staging-to-mart warehouse layer with automated uniqueness and not-null tests",
+      "Metric semantic layer documentation for core SaaS ARR, churn, and cohort definitions",
+      "CI check pipeline validating SQL style and schema contracts on pull requests"
+    ],
+    "progression_next": ["Senior Analytics Engineer", "Data Engineer", "Head of Data"],
+    "typical_entry_level": "Junior to Mid-Level",
+    "salary_note": "Sample US benchmark: $102,000 - $152,000 (varies by city and seniority)"
+  },
+  {
+    "slug": "software-developer",
+    "title": "Software Developer",
+    "category": "Software Engineering",
+    "description": "Architects, builds, tests, and maintains reliable web applications, backend APIs, and distributed software products.",
+    "prerequisites": [
+      "Proficiency in at least one programming language",
+      "Foundational data structures, algorithms, and debugging habits",
+      "Understanding of HTTP, databases, and Git version control"
+    ],
+    "core_skills": [
+      {"name": "Python", "category": "Programming", "importance": "Important", "weight": 1.3},
+      {"name": "TypeScript", "category": "Programming", "importance": "Core", "weight": 1.5},
+      {"name": "React", "category": "Frontend", "importance": "Core", "weight": 1.4},
+      {"name": "FastAPI", "category": "Backend & APIs", "importance": "Important", "weight": 1.3},
+      {"name": "SQL", "category": "Data & Databases", "importance": "Important", "weight": 1.3},
+      {"name": "Git", "category": "Software Engineering", "importance": "Core", "weight": 1.3},
+      {"name": "Automated Testing", "category": "Security & Quality", "importance": "Core", "weight": 1.4},
+      {"name": "System Design", "category": "Software Engineering", "importance": "Important", "weight": 1.3},
+      {"name": "Data Structures & Algorithms", "category": "Software Engineering", "importance": "Core", "weight": 1.4},
+      {"name": "Docker", "category": "Cloud & DevOps", "importance": "Beneficial", "weight": 1.1}
+    ],
+    "recommended_projects": [
+      "Full-stack SaaS task & analytics app with authentication, PostgreSQL, and automated tests",
+      "REST API service with rate limiting, schema validation, and Docker Compose setup",
+      "Accessible React + TypeScript dashboard with interactive state and error boundaries"
+    ],
+    "progression_next": ["Senior Software Engineer", "Tech Lead", "Staff Engineer", "Solutions Architect"],
+    "typical_entry_level": "Entry-Level / New Grad Friendly",
+    "salary_note": "Sample US benchmark: $95,000 - $158,000 (varies by city and seniority)"
+  },
+  {
+    "slug": "backend-engineer",
+    "title": "Backend Engineer",
+    "category": "Software Engineering",
+    "description": "Designs high-reliability APIs, database schemas, authentication flows, background workers, and scalable backend services.",
+    "prerequisites": [
+      "Strong server-side language fluency (Python, Go, Java, or TypeScript/Node.js)",
+      "Relational database modeling, indexing, and transaction safety",
+      "Automated testing and HTTP/REST API fundamentals"
+    ],
+    "core_skills": [
+      {"name": "Python", "category": "Programming", "importance": "Core", "weight": 1.4},
+      {"name": "FastAPI", "category": "Backend & APIs", "importance": "Core", "weight": 1.4},
+      {"name": "PostgreSQL", "category": "Data & Databases", "importance": "Core", "weight": 1.5},
+      {"name": "SQL", "category": "Data & Databases", "importance": "Core", "weight": 1.4},
+      {"name": "Redis", "category": "Data & Databases", "importance": "Important", "weight": 1.3},
+      {"name": "REST & GraphQL APIs", "category": "Backend & APIs", "importance": "Core", "weight": 1.5},
+      {"name": "Authentication & Web Security", "category": "Security & Quality", "importance": "Core", "weight": 1.4},
+      {"name": "System Design", "category": "Software Engineering", "importance": "Core", "weight": 1.5},
+      {"name": "Docker", "category": "Cloud & DevOps", "importance": "Important", "weight": 1.3},
+      {"name": "Automated Testing", "category": "Security & Quality", "importance": "Core", "weight": 1.4}
+    ],
+    "recommended_projects": [
+      "Rate-limited multi-tenant REST API with PostgreSQL migrations, Redis caching, and pytest coverage",
+      "Asynchronous job-queue worker processing file uploads safely with idempotency keys",
+      "OAuth2/JWT authentication service with RBAC and audit logging"
+    ],
+    "progression_next": ["Senior Backend Engineer", "Distributed Systems Architect", "Engineering Manager"],
+    "typical_entry_level": "Entry to Mid-Level",
+    "salary_note": "Sample US benchmark: $105,000 - $168,000 (varies by city and seniority)"
+  },
+  {
+    "slug": "frontend-engineer",
+    "title": "Frontend Engineer",
+    "category": "Software Engineering",
+    "description": "Crafts responsive, accessible, high-performance user interfaces and complex client-side workflows in modern web frameworks.",
+    "prerequisites": [
+      "Semantic HTML, CSS layout systems (Flexbox/Grid), and modern JavaScript",
+      "Understanding of browser DOM, HTTP/JSON, and state management",
+      "Attention to accessibility and responsive design"
+    ],
+    "core_skills": [
+      {"name": "TypeScript", "category": "Programming", "importance": "Core", "weight": 1.6},
+      {"name": "JavaScript", "category": "Programming", "importance": "Core", "weight": 1.5},
+      {"name": "React", "category": "Frontend", "importance": "Core", "weight": 1.7},
+      {"name": "HTML & CSS", "category": "Frontend", "importance": "Core", "weight": 1.5},
+      {"name": "Web Accessibility (a11y)", "category": "Frontend", "importance": "Core", "weight": 1.3},
+      {"name": "Frontend State & Performance", "category": "Frontend", "importance": "Important", "weight": 1.3},
+      {"name": "Automated Testing", "category": "Security & Quality", "importance": "Important", "weight": 1.2},
+      {"name": "Git", "category": "Software Engineering", "importance": "Core", "weight": 1.2}
+    ],
+    "recommended_projects": [
+      "Accessible design-system component library in React + TypeScript with keyboard navigation tests",
+      "Interactive analytics dashboard with optimistic updates, filtering, and Core Web Vitals tuning",
+      "Multi-step form wizard with strict validation and Playwright end-to-end coverage"
+    ],
+    "progression_next": ["Senior Frontend Engineer", "Design Systems Lead", "Full-Stack Engineer"],
+    "typical_entry_level": "Entry-Level / New Grad Friendly",
+    "salary_note": "Sample US benchmark: $92,000 - $152,000 (varies by city and seniority)"
+  },
+  {
+    "slug": "full-stack-engineer",
+    "title": "Full-Stack Engineer",
+    "category": "Software Engineering",
+    "description": "Owns end-to-end product features across React/TypeScript interfaces, backend APIs, relational databases, and CI/CD deployment.",
+    "prerequisites": [
+      "Comfort moving between frontend UI components and backend API logic",
+      "Relational database schema design and Git collaboration",
+      "End-to-end debugging and automated test habits"
+    ],
+    "core_skills": [
+      {"name": "TypeScript", "category": "Programming", "importance": "Core", "weight": 1.5},
+      {"name": "React", "category": "Frontend", "importance": "Core", "weight": 1.5},
+      {"name": "Python", "category": "Programming", "importance": "Important", "weight": 1.3},
+      {"name": "Node.js & Express", "category": "Backend & APIs", "importance": "Important", "weight": 1.3},
+      {"name": "PostgreSQL", "category": "Data & Databases", "importance": "Core", "weight": 1.4},
+      {"name": "REST & GraphQL APIs", "category": "Backend & APIs", "importance": "Core", "weight": 1.4},
+      {"name": "Authentication & Web Security", "category": "Security & Quality", "importance": "Important", "weight": 1.3},
+      {"name": "Docker", "category": "Cloud & DevOps", "importance": "Important", "weight": 1.2},
+      {"name": "CI/CD", "category": "Cloud & DevOps", "importance": "Important", "weight": 1.2},
+      {"name": "Automated Testing", "category": "Security & Quality", "importance": "Core", "weight": 1.3}
+    ],
+    "recommended_projects": [
+      "End-to-end SaaS workspace with auth, PostgreSQL, REST API, and GitHub Actions CI",
+      "Real-time collaborative tracker with TypeScript types shared across client & API",
+      "Containerized web app deployed with automated integration and UI tests"
+    ],
+    "progression_next": ["Senior Full-Stack Engineer", "Product Engineer", "Tech Lead"],
+    "typical_entry_level": "Entry to Mid-Level",
+    "salary_note": "Sample US benchmark: $100,000 - $164,000 (varies by city and seniority)"
+  },
+  {
+    "slug": "cloud-devops-engineer",
+    "title": "Cloud / DevOps Engineer",
+    "category": "Cloud & DevOps",
+    "description": "Automates cloud infrastructure, CI/CD delivery pipelines, container orchestration, security hardening, and production observability.",
+    "prerequisites": [
+      "Strong Linux command-line and networking fundamentals",
+      "Scripting proficiency in Python or Bash",
+      "Understanding of Git, containers, and HTTP services"
+    ],
+    "core_skills": [
+      {"name": "Cloud Platforms (AWS/GCP/Azure)", "category": "Cloud & DevOps", "importance": "Core", "weight": 1.7},
+      {"name": "Docker", "category": "Cloud & DevOps", "importance": "Core", "weight": 1.6},
+      {"name": "Kubernetes", "category": "Cloud & DevOps", "importance": "Core", "weight": 1.5},
+      {"name": "Terraform & IaC", "category": "Cloud & DevOps", "importance": "Core", "weight": 1.5},
+      {"name": "CI/CD", "category": "Cloud & DevOps", "importance": "Core", "weight": 1.5},
+      {"name": "Bash & Linux", "category": "Cloud & DevOps", "importance": "Core", "weight": 1.4},
+      {"name": "Observability & Monitoring", "category": "Cloud & DevOps", "importance": "Important", "weight": 1.3},
+      {"name": "Python", "category": "Programming", "importance": "Important", "weight": 1.2},
+      {"name": "Git", "category": "Software Engineering", "importance": "Core", "weight": 1.2}
+    ],
+    "recommended_projects": [
+      "Zero-downtime CI/CD pipeline building, scanning, and deploying Dockerized services via Terraform",
+      "Kubernetes multi-service stack with Prometheus + Grafana alerting dashboards",
+      "Automated cloud IAM least-privilege & backup verification scripts"
+    ],
+    "progression_next": ["Senior Site Reliability Engineer (SRE)", "Cloud Architect", "Platform Engineering Lead"],
+    "typical_entry_level": "Junior to Mid-Level",
+    "salary_note": "Sample US benchmark: $112,000 - $172,000 (varies by city and seniority)"
+  },
+  {
+    "slug": "qa-automation-engineer",
+    "title": "QA / Test Automation Engineer",
+    "category": "Security & Quality",
+    "description": "Safeguards software reliability by designing automated UI, API, and regression test suites integrated directly into CI/CD pipelines.",
+    "prerequisites": [
+      "Programming fluency in Python or TypeScript/JavaScript",
+      "Understanding of web apps, REST APIs, and SQL verification",
+      "Systematic mindset for edge cases and failure modes"
+    ],
+    "core_skills": [
+      {"name": "Automated Testing", "category": "Security & Quality", "importance": "Core", "weight": 1.7},
+      {"name": "End-to-End QA Automation", "category": "Security & Quality", "importance": "Core", "weight": 1.7},
+      {"name": "Python", "category": "Programming", "importance": "Important", "weight": 1.3},
+      {"name": "TypeScript", "category": "Programming", "importance": "Important", "weight": 1.3},
+      {"name": "CI/CD", "category": "Cloud & DevOps", "importance": "Core", "weight": 1.4},
+      {"name": "SQL", "category": "Data & Databases", "importance": "Important", "weight": 1.2},
+      {"name": "REST & GraphQL APIs", "category": "Backend & APIs", "importance": "Important", "weight": 1.3},
+      {"name": "Git", "category": "Software Engineering", "importance": "Core", "weight": 1.2}
+    ],
+    "recommended_projects": [
+      "Playwright + pytest end-to-end test suite with CI failure screenshots and trace artifacts",
+      "API contract & negative-input fuzzing suite against a FastAPI service",
+      "Cross-browser regression matrix running automatically on every GitHub pull request"
+    ],
+    "progression_next": ["Senior SDET", "Quality Engineering Lead", "DevOps / Release Engineer"],
+    "typical_entry_level": "Entry-Level / New Grad Friendly",
+    "salary_note": "Sample US benchmark: $80,000 - $128,000 (varies by city and seniority)"
+  },
+  {
+    "slug": "financial-analyst",
+    "title": "Financial Analyst",
+    "category": "Finance & Accounting",
+    "description": "Builds 3-statement financial models, evaluates budgets and variance drivers, forecasts cash flow, and advises leadership on capital allocation.",
+    "prerequisites": [
+      "Foundational understanding of income statements, balance sheets, and cash flow",
+      "Strong spreadsheet fluency and quantitative reasoning",
+      "Attention to detail when reconciling assumptions and historicals"
+    ],
+    "core_skills": [
+      {"name": "Financial Modeling & Valuation", "category": "Finance & Accounting", "importance": "Core", "weight": 1.7},
+      {"name": "Excel", "category": "Analytics & BI", "importance": "Core", "weight": 1.6},
+      {"name": "Budgeting & Variance Analysis", "category": "Finance & Accounting", "importance": "Core", "weight": 1.5},
+      {"name": "Accounting & GAAP", "category": "Finance & Accounting", "importance": "Core", "weight": 1.4},
+      {"name": "Power BI", "category": "Analytics & BI", "importance": "Important", "weight": 1.2},
+      {"name": "SQL", "category": "Data & Databases", "importance": "Beneficial", "weight": 1.1},
+      {"name": "Communication & Storytelling", "category": "Professional Skills", "importance": "Core", "weight": 1.4}
+    ],
+    "recommended_projects": [
+      "3-statement integrated financial forecast & DCF valuation workbook for a public retail company",
+      "Monthly budget-vs-actual variance dashboard with waterfall drivers in Excel + Power BI",
+      "SaaS unit economics model (CAC payback, LTV/CAC, gross margin sensitivity)"
+    ],
+    "progression_next": ["Senior Financial Analyst", "FP&A Manager", "Corporate Development Associate", "VP of Finance"],
+    "typical_entry_level": "Entry-Level / New Grad Friendly",
+    "salary_note": "Sample US benchmark: $70,000 - $112,000 (varies by city and seniority)"
+  },
+  {
+    "slug": "staff-accountant",
+    "title": "Staff Accountant / Audit Associate",
+    "category": "Finance & Accounting",
+    "description": "Maintains general ledger integrity, executes month-end close reconciliations, prepares GAAP-compliant financial statements, and supports internal/external audits.",
+    "prerequisites": [
+      "Coursework or degree in Accounting, Finance, or Business Administration",
+      "Understanding of debits, credits, accruals, and GAAP principles",
+      "Organized documentation habits for audit trails"
+    ],
+    "core_skills": [
+      {"name": "Accounting & GAAP", "category": "Finance & Accounting", "importance": "Core", "weight": 1.7},
+      {"name": "Excel", "category": "Analytics & BI", "importance": "Core", "weight": 1.5},
+      {"name": "Budgeting & Variance Analysis", "category": "Finance & Accounting", "importance": "Important", "weight": 1.3},
+      {"name": "Risk & Compliance", "category": "Finance & Accounting", "importance": "Core", "weight": 1.5},
+      {"name": "Data Cleaning", "category": "Data Science", "importance": "Important", "weight": 1.1},
+      {"name": "Communication & Storytelling", "category": "Professional Skills", "importance": "Important", "weight": 1.2}
+    ],
+    "recommended_projects": [
+      "Month-end close checklist & automated bank-to-ledger reconciliation template in Excel",
+      "SOX internal-controls walkthrough and sample testing workpaper",
+      "Small-business GAAP financial statement pack with cash-flow bridge"
+    ],
+    "progression_next": ["Senior Accountant", "Accounting Manager", "Controller", "CPA / Audit Manager"],
+    "typical_entry_level": "Entry-Level / New Grad Friendly",
+    "salary_note": "Sample US benchmark: $62,000 - $94,000 (varies by city and seniority)"
+  },
+  {
+    "slug": "digital-marketing-specialist",
+    "title": "Digital Marketing Specialist",
+    "category": "Marketing & Growth",
+    "description": "Plans, launches, and optimizes multi-channel acquisition campaigns across search (SEO/SEM), paid social, email lifecycle, and CRM funnels.",
+    "prerequisites": [
+      "Clear persuasive writing and audience empathy",
+      "Comfort interpreting funnel metrics (CTR, CPA, ROAS, conversion rate)",
+      "Curiosity for iterative creative and landing-page testing"
+    ],
+    "core_skills": [
+      {"name": "SEO & Search Marketing", "category": "Marketing & Growth", "importance": "Core", "weight": 1.6},
+      {"name": "Content & Copywriting", "category": "Marketing & Growth", "importance": "Core", "weight": 1.5},
+      {"name": "Paid Media & Social Campaigns", "category": "Marketing & Growth", "importance": "Core", "weight": 1.5},
+      {"name": "CRM & Lifecycle Automation", "category": "Marketing & Growth", "importance": "Important", "weight": 1.3},
+      {"name": "Product Analytics", "category": "Analytics & BI", "importance": "Important", "weight": 1.3},
+      {"name": "Statistics", "category": "Mathematics & Analytics", "importance": "Important", "weight": 1.1},
+      {"name": "Excel", "category": "Analytics & BI", "importance": "Important", "weight": 1.1},
+      {"name": "Communication & Storytelling", "category": "Professional Skills", "importance": "Core", "weight": 1.3}
+    ],
+    "recommended_projects": [
+      "Complete SEO keyword audit & content brief targeting high-intent organic search terms",
+      "Paid acquisition funnel teardown comparing CAC, ROAS, and landing page conversion tests",
+      "5-step lifecycle onboarding email sequence with segmentation rules in HubSpot/Mailchimp"
+    ],
+    "progression_next": ["Growth Marketing Manager", "Performance Marketing Lead", "Head of Growth"],
+    "typical_entry_level": "Entry-Level / New Grad Friendly",
+    "salary_note": "Sample US benchmark: $56,000 - $92,000 (varies by city and seniority)"
+  },
+  {
+    "slug": "product-manager",
+    "title": "Product Manager",
+    "category": "Business & Product",
+    "description": "Defines product strategy, conducts customer discovery, prioritizes high-impact roadmaps, and aligns design, engineering, and go-to-market teams.",
+    "prerequisites": [
+      "Structured problem framing and customer empathy",
+      "Ability to synthesize qualitative interviews and quantitative funnel data",
+      "Strong cross-functional written and verbal communication"
+    ],
+    "core_skills": [
+      {"name": "Product Management", "category": "Business & Product", "importance": "Core", "weight": 1.7},
+      {"name": "UX Research & Prototyping", "category": "Business & Product", "importance": "Core", "weight": 1.4},
+      {"name": "Product Analytics", "category": "Analytics & BI", "importance": "Core", "weight": 1.4},
+      {"name": "Business Analysis", "category": "Business & Product", "importance": "Core", "weight": 1.4},
+      {"name": "Agile & Product Delivery", "category": "Business & Product", "importance": "Core", "weight": 1.3},
+      {"name": "SQL", "category": "Data & Databases", "importance": "Beneficial", "weight": 1.1},
+      {"name": "Communication & Storytelling", "category": "Professional Skills", "importance": "Core", "weight": 1.5}
+    ],
+    "recommended_projects": [
+      "Product teardown & PRD proposing a high-ROI onboarding improvement with success metrics",
+      "Customer discovery interview synthesis and RICE-prioritized quarterly roadmap",
+      "Go-to-market launch plan with positioning, pricing tiers, and adoption KPIs"
+    ],
+    "progression_next": ["Senior Product Manager", "Group PM", "Director of Product", "VP of Product"],
+    "typical_entry_level": "Associate PM / Mid-Level",
+    "salary_note": "Sample US benchmark: $98,000 - $165,000 (varies by city and seniority)"
+  },
+  {
+    "slug": "hr-talent-specialist",
+    "title": "HR & Talent Specialist",
+    "category": "Human Resources",
+    "description": "Drives structured recruiting pipelines, employee onboarding, HRIS data hygiene, workplace compliance, and retention initiatives.",
+    "prerequisites": [
+      "High integrity, discretion with sensitive employee data, and strong interpersonal skills",
+      "Structured interviewing and scheduling coordination habits",
+      "Comfort tracking hiring funnel metrics in spreadsheets or HRIS tools"
+    ],
+    "core_skills": [
+      {"name": "Talent Acquisition & Recruiting", "category": "Human Resources", "importance": "Core", "weight": 1.7},
+      {"name": "Employee Relations & HR Compliance", "category": "Human Resources", "importance": "Core", "weight": 1.5},
+      {"name": "HRIS & People Analytics", "category": "Human Resources", "importance": "Core", "weight": 1.4},
+      {"name": "Excel", "category": "Analytics & BI", "importance": "Important", "weight": 1.2},
+      {"name": "Project Management", "category": "Business & Product", "importance": "Important", "weight": 1.1},
+      {"name": "Communication & Storytelling", "category": "Professional Skills", "importance": "Core", "weight": 1.5}
+    ],
+    "recommended_projects": [
+      "Structured interview rubric & candidate scorecard minimizing hiring bias",
+      "90-day employee onboarding playbook and pulse-survey retention dashboard",
+      "Recruiting funnel efficiency report tracking time-to-fill and source conversion"
+    ],
+    "progression_next": ["Senior Recruiter", "HR Business Partner (HRBP)", "People Operations Manager"],
+    "typical_entry_level": "Entry-Level / New Grad Friendly",
+    "salary_note": "Sample US benchmark: $55,000 - $88,000 (varies by city and seniority)"
+  },
+  {
+    "slug": "operations-supply-chain-analyst",
+    "title": "Operations & Supply Chain Analyst",
+    "category": "Operations & Supply Chain",
+    "description": "Optimizes inventory levels, demand forecasting, supplier SLAs, logistics routing, and lean operational workflows across physical or service networks.",
+    "prerequisites": [
+      "Strong spreadsheet modeling and analytical problem solving",
+      "Understanding of inventory turnover, lead times, and process bottlenecks",
+      "Structured vendor and cross-team coordination skills"
+    ],
+    "core_skills": [
+      {"name": "Supply Chain & Logistics", "category": "Operations & Supply Chain", "importance": "Core", "weight": 1.7},
+      {"name": "Lean & Six Sigma", "category": "Operations & Supply Chain", "importance": "Core", "weight": 1.5},
+      {"name": "Excel", "category": "Analytics & BI", "importance": "Core", "weight": 1.5},
+      {"name": "Vendor & Contract Management", "category": "Operations & Supply Chain", "importance": "Important", "weight": 1.3},
+      {"name": "SQL", "category": "Data & Databases", "importance": "Important", "weight": 1.2},
+      {"name": "Power BI", "category": "Analytics & BI", "importance": "Important", "weight": 1.2},
+      {"name": "Project Management", "category": "Business & Product", "importance": "Important", "weight": 1.2}
+    ],
+    "recommended_projects": [
+      "Safety-stock & reorder-point inventory optimization workbook reducing stockouts",
+      "Value-stream map & root-cause Kaizen plan cutting fulfillment cycle time",
+      "Supplier scorecard dashboard tracking on-time delivery and defect rates"
+    ],
+    "progression_next": ["Supply Chain Manager", "Operations Manager", "Director of Logistics"],
+    "typical_entry_level": "Entry-Level / New Grad Friendly",
+    "salary_note": "Sample US benchmark: $64,000 - $104,000 (varies by city and seniority)"
+  },
+  {
+    "slug": "customer-success-sales-specialist",
+    "title": "Customer Success & B2B Sales Specialist",
+    "category": "Sales & Customer Success",
+    "description": "Manages client onboarding, consultative B2B pipeline qualification, quarterly business reviews (QBRs), and net revenue retention.",
+    "prerequisites": [
+      "Persuasive, empathetic communication and active listening",
+      "Disciplined CRM note-taking and pipeline follow-through",
+      "Ability to tie product capabilities to measurable customer ROI"
+    ],
+    "core_skills": [
+      {"name": "Customer Success & Retention", "category": "Sales & Customer Success", "importance": "Core", "weight": 1.6},
+      {"name": "B2B Sales & Pipeline Management", "category": "Sales & Customer Success", "importance": "Core", "weight": 1.6},
+      {"name": "CRM & Lifecycle Automation", "category": "Marketing & Growth", "importance": "Core", "weight": 1.4},
+      {"name": "Business Analysis", "category": "Business & Product", "importance": "Important", "weight": 1.2},
+      {"name": "Excel", "category": "Analytics & BI", "importance": "Important", "weight": 1.1},
+      {"name": "Communication & Storytelling", "category": "Professional Skills", "importance": "Core", "weight": 1.6}
+    ],
+    "recommended_projects": [
+      "Customer health-score model & renewal risk playbook for a B2B SaaS account portfolio",
+      "Executive QBR deck quantifying customer ROI and expansion opportunities",
+      "Outbound qualification sequence and objection-handling guide in HubSpot/Salesforce"
+    ],
+    "progression_next": ["Senior Account Executive", "Customer Success Manager", "VP of Revenue"],
+    "typical_entry_level": "Entry-Level / New Grad Friendly",
+    "salary_note": "Sample US benchmark: $58,000 - $105,000 (base + variable varies by quota)"
+  },
+  {
+    "slug": "mechanical-cad-engineer",
+    "title": "Mechanical / CAD Design Engineer",
+    "category": "Core Engineering",
+    "description": "Creates 3D mechanical assemblies, GD&T production drawings, bill-of-materials (BOM) documentation, and manufacturability analyses.",
+    "prerequisites": [
+      "Degree or coursework in Mechanical, Industrial, or Manufacturing Engineering",
+      "Fundamentals of statics, materials, and tolerance stack-ups",
+      "Hands-on familiarity with 3D CAD modeling"
+    ],
+    "core_skills": [
+      {"name": "CAD & Mechanical Design", "category": "Core Engineering", "importance": "Core", "weight": 1.7},
+      {"name": "Manufacturing & Quality Engineering", "category": "Core Engineering", "importance": "Core", "weight": 1.6},
+      {"name": "Lean & Six Sigma", "category": "Operations & Supply Chain", "importance": "Important", "weight": 1.3},
+      {"name": "Project Management", "category": "Business & Product", "importance": "Important", "weight": 1.2},
+      {"name": "Excel", "category": "Analytics & BI", "importance": "Important", "weight": 1.1},
+      {"name": "Communication & Storytelling", "category": "Professional Skills", "importance": "Important", "weight": 1.2}
+    ],
+    "recommended_projects": [
+      "Parametric SolidWorks/Fusion 360 assembly with GD&T drawings and full BOM",
+      "Design-for-Manufacturability (DFM) cost-reduction study & FMEA risk matrix",
+      "Tolerance stack-up spreadsheet and prototype validation test plan"
+    ],
+    "progression_next": ["Senior Mechanical Engineer", "Lead Product Design Engineer", "Engineering Manager"],
+    "typical_entry_level": "Entry-Level / New Grad Friendly",
+    "salary_note": "Sample US benchmark: $74,000 - $118,000 (varies by city and seniority)"
+  }
+]

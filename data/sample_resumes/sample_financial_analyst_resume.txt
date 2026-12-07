@@ -1,0 +1,22 @@
+PRIYA NAIR (SAMPLE RESUME)
+Chicago, IL | priya.nair.sample@example.com
+
+SUMMARY
+Finance graduate with internship experience in 3-statement financial modeling, FP&A budgeting, variance analysis, and GAAP reconciliations using Excel and Power BI.
+
+EDUCATION
+B.S. in Finance & Accounting, Midwest State University (2025)
+Relevant Coursework: Corporate Valuation, Financial Accounting (GAAP), Managerial Cost Accounting, Corporate Finance
+
+EXPERIENCE
+FP&A Finance Intern, Summit Consumer Goods (Summer 2025)
+- Built monthly budget-vs-actual variance models in Excel (PivotTables, XLOOKUP) covering $18M in regional operating expenses.
+- Assisted month-end close reconciliations under GAAP and prepared executive P&L decks in Power BI.
+- Conducted DCF and sensitivity analysis for a capital equipment investment proposal.
+
+PROJECTS
+Public Retail Valuation & Cash Flow Case Study
+- Built an integrated 3-statement financial model and discounted cash flow (DCF) valuation in Excel.
+
+SKILLS
+Financial Modeling & Valuation, Excel, Budgeting & Variance Analysis, Accounting & GAAP, Power BI, Communication & Storytelling, SQL

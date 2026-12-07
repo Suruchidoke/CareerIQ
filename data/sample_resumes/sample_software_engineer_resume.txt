@@ -1,0 +1,22 @@
+MAYA CHEN (SAMPLE RESUME)
+Seattle, WA | maya.chen.sample@example.com | github.com/mayachen-sample
+
+SUMMARY
+Full-Stack Software Engineer with 2 years of experience building TypeScript/React web applications and Python FastAPI microservices backed by PostgreSQL and Docker.
+
+EDUCATION
+B.S. in Software Engineering, Pacific Tech University (2024)
+Relevant Coursework: Data Structures & Algorithms, Operating Systems, Database Systems, Web Security
+
+EXPERIENCE
+Software Engineer, HarborCloud Apps (2024 - Present)
+- Built accessible React + TypeScript dashboards reducing page interaction latency by 32% using Vite and React Query.
+- Designed REST APIs in FastAPI with PostgreSQL migrations, Redis caching, and JWT authentication.
+- Implemented GitHub Actions CI/CD workflows running pytest unit tests and Playwright end-to-end checks.
+
+PROJECTS
+OpenTask Collaborative Workspace
+- Containerized React, FastAPI, and PostgreSQL stack with Docker Compose and RBAC authorization.
+
+SKILLS
+TypeScript, JavaScript, React, HTML & CSS, Python, FastAPI, PostgreSQL, SQL, Redis, Docker, CI/CD, Automated Testing, End-to-End QA Automation, Git, System Design

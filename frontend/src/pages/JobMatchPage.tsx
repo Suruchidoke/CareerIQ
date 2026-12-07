@@ -35,6 +35,7 @@ export const JobMatchPage: React.FC = () => {
 
   const [listingsData, setListingsData] = useState<JobListingsResponse | null>(null);
   const [searchQuery, setSearchQuery] = useState("");
+  const [jobSource, setJobSource] = useState<"sample" | "live">("sample");
   const [searchingJobs, setSearchingJobs] = useState(false);
 
   const [resumes, setResumes] = useState<ResumeSummary[]>([]);
@@ -50,10 +51,11 @@ export const JobMatchPage: React.FC = () => {
   const [company, setCompany] = useState("");
   const [jdText, setJdText] = useState("");
 
-  const loadListings = async (q?: string) => {
+  const loadListings = async (q?: string, sourceOverride?: "sample" | "live") => {
+    const src = sourceOverride || jobSource;
     setSearchingJobs(true);
     try {
-      const feed = await api.listJobListings(q);
+      const feed = await api.listJobListings(q, src);
       setListingsData(feed);
     } catch {
       // Keep page functional even if feed fails
@@ -202,24 +204,52 @@ export const JobMatchPage: React.FC = () => {
                 : "Live postings from Adzuna Jobs API"
             }
             action={
-              <form
-                onSubmit={(e) => {
-                  e.preventDefault();
-                  void loadListings(searchQuery);
-                }}
-                className="flex items-center gap-2"
-              >
-                <input
-                  type="text"
-                  value={searchQuery}
-                  onChange={(e) => setSearchQuery(e.target.value)}
-                  placeholder="Filter jobs (e.g. Python, SQL, ML)..."
-                  className="w-56 rounded-xl border border-slate-300 px-3.5 py-2 text-sm"
-                />
-                <Button type="submit" variant="outline" size="sm" loading={searchingJobs}>
-                  <Search className="h-4 w-4" /> Search
-                </Button>
-              </form>
+              <div className="flex flex-wrap items-center gap-2.5">
+                <div className="inline-flex rounded-xl border border-slate-200 bg-slate-100 p-1">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setJobSource("sample");
+                      void loadListings(searchQuery, "sample");
+                    }}
+                    className={`rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors ${
+                      jobSource === "sample" ? "bg-white text-navy-900 shadow-sm" : "text-slate-600"
+                    }`}
+                  >
+                    Sample Library (23)
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setJobSource("live");
+                      void loadListings(searchQuery, "live");
+                    }}
+                    className={`rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors ${
+                      jobSource === "live" ? "bg-white text-navy-900 shadow-sm" : "text-slate-600"
+                    }`}
+                  >
+                    Live Public Jobs
+                  </button>
+                </div>
+                <form
+                  onSubmit={(e) => {
+                    e.preventDefault();
+                    void loadListings(searchQuery);
+                  }}
+                  className="flex items-center gap-2"
+                >
+                  <input
+                    type="text"
+                    value={searchQuery}
+                    onChange={(e) => setSearchQuery(e.target.value)}
+                    placeholder="Filter jobs (e.g. Python, SQL, ML)..."
+                    className="w-56 rounded-xl border border-slate-300 px-3.5 py-2 text-sm"
+                  />
+                  <Button type="submit" variant="outline" size="sm" loading={searchingJobs}>
+                    <Search className="h-4 w-4" /> Search
+                  </Button>
+                </form>
+              </div>
             }
           />
           <CardBody>

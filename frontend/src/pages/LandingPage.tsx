@@ -14,6 +14,7 @@ import {
   Target,
 } from "lucide-react";
 import { useAuth } from "../context/AuthContext";
+import { CREATOR_CONFIG } from "../config/creator";
 import { Badge } from "../components/ui/Badge";
 import { Button } from "../components/ui/Button";
 import { ProgressBar } from "../components/ui/ProgressBar";
@@ -348,6 +349,72 @@ export const LandingPage: React.FC = () => {
         </div>
       </section>
 
+      {/* About & Methodology */}
+      <section className="border-t border-slate-200 bg-[#FAFBFD] py-16">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8">
+          <div className="grid gap-8 lg:grid-cols-12 items-start">
+            <div className="lg:col-span-7">
+              <p className="text-sm font-bold uppercase tracking-widest text-[#1D4ED8]">
+                About & Engineering
+              </p>
+              <h2 className="mt-2 font-display text-3xl font-extrabold text-[#0B1324]">
+                Transparent career analytics—no black-box claims
+              </h2>
+              <p className="mt-3 text-base leading-relaxed text-slate-600">
+                CareerIQ combines FastAPI, PostgreSQL/SQLite, Pandas, NumPy, scikit-learn TF-IDF
+                cosine similarity, and a curated multi-sector skill taxonomy to show exactly how
+                your resume aligns with target roles across Tech, Finance, Marketing, Product, HR,
+                Operations, and Engineering.
+              </p>
+            </div>
+            <div className="lg:col-span-5 rounded-2xl border border-slate-200 bg-white p-6 shadow-card">
+              <p className="text-xs font-bold uppercase tracking-wider text-slate-400">
+                Created By
+              </p>
+              <h3 className="mt-1 font-display text-xl font-bold text-[#0B1324]">
+                {CREATOR_CONFIG.name}
+              </h3>
+              <p className="mt-1 text-sm text-slate-600">{CREATOR_CONFIG.role}</p>
+              <div className="mt-4 flex flex-wrap gap-3 text-sm font-semibold">
+                {CREATOR_CONFIG.portfolioUrl && (
+                  <a
+                    href={CREATOR_CONFIG.portfolioUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-[#1D4ED8] hover:underline"
+                  >
+                    Portfolio →
+                  </a>
+                )}
+                {CREATOR_CONFIG.githubUrl && (
+                  <a
+                    href={CREATOR_CONFIG.githubUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-slate-700 hover:underline"
+                  >
+                    GitHub →
+                  </a>
+                )}
+                {CREATOR_CONFIG.linkedinUrl && (
+                  <a
+                    href={CREATOR_CONFIG.linkedinUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-slate-700 hover:underline"
+                  >
+                    LinkedIn →
+                  </a>
+                )}
+                <Link to="/resumes" className="text-[#0B1324] hover:underline">
+                  Launch Workbench →
+                </Link>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* FAQ */}
       <section className="border-t border-slate-200 bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-5 sm:px-8">
@@ -388,10 +455,20 @@ export const LandingPage: React.FC = () => {
           <div>
             <span className="font-display text-lg font-extrabold text-[#0B1324]">CareerIQ</span>
             <p className="mt-1 text-sm text-slate-600">
-              Free career readiness workbench · Open guest access · Privacy-first resume parsing.
+              Built by <strong className="font-semibold text-[#0B1324]">{CREATOR_CONFIG.name}</strong> · Free career readiness workbench · Privacy-first resume parsing.
             </p>
           </div>
           <div className="flex flex-wrap gap-6 text-sm font-medium text-slate-700">
+            {CREATOR_CONFIG.portfolioUrl && (
+              <a
+                href={CREATOR_CONFIG.portfolioUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="text-[#1D4ED8] hover:underline"
+              >
+                Portfolio
+              </a>
+            )}
             <Link to="/resumes" className="hover:text-[#0B1324]">Resume Check</Link>
             <Link to="/job-match" className="hover:text-[#0B1324]">Job Match</Link>
             <Link to="/careers" className="hover:text-[#0B1324]">Careers</Link>

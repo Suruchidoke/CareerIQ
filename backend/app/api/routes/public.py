@@ -21,6 +21,45 @@ from app.services.roadmap_generator import generate_personalized_roadmap
 router = APIRouter(prefix="/api/public", tags=["Guest / Public Tools"])
 settings = get_settings()
 
+SAMPLE_RESUMES_META = [
+    {
+        "id": "data-analyst",
+        "label": "Jordan Patel — Data Analyst Intern",
+        "filename": "sample_data_analyst_resume.txt",
+        "target_role": "Data Analyst",
+    },
+    {
+        "id": "software-engineer",
+        "label": "Maya Chen — Full-Stack Software Engineer",
+        "filename": "sample_software_engineer_resume.txt",
+        "target_role": "Full-Stack Engineer",
+    },
+    {
+        "id": "ml-engineer",
+        "label": "Arjun Rao — Machine Learning Engineer",
+        "filename": "sample_ml_engineer_resume.txt",
+        "target_role": "ML Engineer",
+    },
+    {
+        "id": "financial-analyst",
+        "label": "Priya Nair — Financial Analyst (FP&A)",
+        "filename": "sample_financial_analyst_resume.txt",
+        "target_role": "Financial Analyst",
+    },
+    {
+        "id": "digital-marketer",
+        "label": "Elena Gomez — Digital Marketing Specialist",
+        "filename": "sample_digital_marketer_resume.txt",
+        "target_role": "Digital Marketing Specialist",
+    },
+]
+
+
+class GuestResumeTextRequest(BaseModel):
+    resume_text: str = Field(..., min_length=40, max_length=60000)
+    filename: str = Field("pasted_resume.txt", max_length=160)
+    target_role: Optional[str] = Field(None, max_length=120)
+
 
 class GuestJobMatchRequest(BaseModel):
     resume_text: str = Field(..., min_length=40, max_length=60000)
@@ -50,8 +89,27 @@ class GuestAssessmentSubmit(BaseModel):
 @router.get("/jobs/listings")
 async def public_job_listings(
     q: Optional[str] = Query(None, description="Search keyword"),
+    source: str = Query("auto", description="auto | live | sample"),
 ):
-    return await fetch_job_listings(query=q)
+    return await fetch_job_listings(query=q, source=source)
+
+
+@router.get("/sample-resumes")
+def list_sample_resumes():
+    sample_dir = settings.data_dir / "sample_resumes"
+    items = []
+    for meta in SAMPLE_RESUMES_META:
+        path = sample_dir / meta["filename"]
+        if path.exists():
+            items.append(
+                {
+                    "id": meta["id"],
+                    "label": meta["label"],
+                    "target_role": meta["target_role"],
+                    "text": path.read_text(encoding="utf-8"),
+                }
+            )
+    return items
 
 
 @router.post(
@@ -75,6 +133,38 @@ async def public_resume_analyze(
         "file_type": file_type,
         "file_size_bytes": len(content),
         "extracted_text": extracted_text,
+        "word_count": analysis["word_count"],
+        "completeness_score": analysis["completeness_score"],
+        "detected_sections": analysis["detected_sections"],
+        "missing_sections": analysis["missing_sections"],
+        "keyword_suggestions": analysis["keyword_suggestions"],
+        "quality_feedback": analysis["quality_feedback"],
+        "extracted_skills": [
+            {
+                "skill_name": s.skill_name,
+                "category": s.category,
+                "confidence": s.confidence,
+                "mention_count": s.mention_count,
+                "matched_alias": s.matched_alias,
+            }
+            for s in skills
+        ],
+        "persisted": False,
+    }
+
+
+@router.post(
+    "/resume-analyze-text",
+    dependencies=[Depends(rate_limit_dependency("public_resume_text", settings.RATE_LIMIT_ANALYZE_PER_MINUTE))],
+)
+def public_resume_analyze_text(payload: GuestResumeTextRequest, db: Session = Depends(get_db)):
+    clean_text = sanitize_text(payload.resume_text, max_length=60000)
+    analysis, skills = analyze_resume_text(clean_text, db=db, target_role=payload.target_role)
+    return {
+        "original_filename": sanitize_text(payload.filename, max_length=160) or "pasted_resume.txt",
+        "file_type": "text",
+        "file_size_bytes": len(clean_text.encode("utf-8")),
+        "extracted_text": clean_text,
         "word_count": analysis["word_count"],
         "completeness_score": analysis["completeness_score"],
         "detected_sections": analysis["detected_sections"],

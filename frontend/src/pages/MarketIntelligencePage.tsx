@@ -141,20 +141,20 @@ export const MarketIntelligencePage: React.FC = () => {
         <Card>
           <CardHeader
             title="Sample Salary Range Benchmarks (USD)"
-            subtitle="Min and Max illustrative ranges by role"
+            subtitle="Min and Max illustrative ranges across 22 multi-sector roles"
           />
           <CardBody>
-            <div className="h-80 w-full">
+            <div className="h-[480px] w-full">
               <ResponsiveContainer width="100%" height="100%">
                 <BarChart
                   data={data.role_salaries}
-                  margin={{ top: 10, right: 20, left: 10, bottom: 35 }}
+                  margin={{ top: 10, right: 20, left: 10, bottom: 110 }}
                 >
                   <CartesianGrid strokeDasharray="3 3" stroke="#E2E8F0" />
                   <XAxis
                     dataKey="role_title"
-                    tick={{ fontSize: 12 }}
-                    angle={-20}
+                    tick={{ fontSize: 10 }}
+                    angle={-40}
                     textAnchor="end"
                     interval={0}
                   />

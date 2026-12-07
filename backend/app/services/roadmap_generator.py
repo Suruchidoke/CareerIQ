@@ -126,6 +126,111 @@ SKILL_LEARNING_BLUEPRINTS: Dict[str, dict] = {
         "practice": "Draft clear problem statements, KPI trees, user stories, and stakeholder tradeoff matrices.",
         "project": "Write a complete Business Requirements Document for a checkout conversion initiative.",
     },
+    "Financial Modeling & Valuation": {
+        "hours": 14,
+        "practice": "Build an integrated 3-statement model (Income, Balance Sheet, Cash Flow) and run a 2D WACC/Terminal Growth sensitivity table.",
+        "project": "Publish a DCF & comparable-company valuation workbook for a public retail business.",
+    },
+    "Accounting & GAAP": {
+        "hours": 10,
+        "practice": "Practice accrual vs cash journal entries, prepaid/deferred revenue schedules, and month-end bank reconciliations.",
+        "project": "Create a month-end close checklist and GAAP reconciliation pack for a sample SMB.",
+    },
+    "Budgeting & Variance Analysis": {
+        "hours": 8,
+        "practice": "Decompose revenue and OPEX misses into price/rate vs volume variances using waterfall charts.",
+        "project": "Build an interactive annual operating budget & variance tracker in Excel.",
+    },
+    "Risk & Compliance": {
+        "hours": 8,
+        "practice": "Document segregation-of-duties matrices and design sample internal control tests.",
+        "project": "Draft a SOX-style internal controls walkthrough and exception log.",
+    },
+    "SEO & Search Marketing": {
+        "hours": 8,
+        "practice": "Perform keyword intent clustering, on-page title/meta optimization, and technical canonical/crawl audits.",
+        "project": "Create an SEO growth audit and 5-article organic content brief for a SaaS or e-commerce brand.",
+    },
+    "Content & Copywriting": {
+        "hours": 6,
+        "practice": "Write value-driven landing page hero variants, objection-handling FAQs, and 5-step onboarding emails.",
+        "project": "Build a conversion copywriting swipe file and landing page wireframe.",
+    },
+    "Paid Media & Social Campaigns": {
+        "hours": 8,
+        "practice": "Model funnel economics (CTR, CPC, CPA, ROAS, CAC payback) across search and paid social ad sets.",
+        "project": "Design a multi-channel paid acquisition test plan with budget allocation rules.",
+    },
+    "CRM & Lifecycle Automation": {
+        "hours": 8,
+        "practice": "Map lead scoring rules, lifecycle stages, and triggered retention/win-back flows.",
+        "project": "Document a segmented CRM onboarding & renewal automation blueprint.",
+    },
+    "Product Management": {
+        "hours": 12,
+        "practice": "Write a crisp PRD with problem statement, non-goals, user stories, and RICE prioritization.",
+        "project": "Publish a full product teardown and quarterly roadmap proposal with North Star metrics.",
+    },
+    "UX Research & Prototyping": {
+        "hours": 8,
+        "practice": "Write unbiased behavioral interview scripts and run 3 moderated usability test sessions.",
+        "project": "Synthesize user interview insights into low-fidelity wireframes and key design fixes.",
+    },
+    "Project Management": {
+        "hours": 6,
+        "practice": "Build a Work Breakdown Structure (WBS), critical-path timeline, and RAID risk register.",
+        "project": "Create a cross-functional launch plan with milestone owners and contingency triggers.",
+    },
+    "Talent Acquisition & Recruiting": {
+        "hours": 8,
+        "practice": "Design Boolean sourcing strings, structured behavioral scorecards, and funnel conversion tracking.",
+        "project": "Build a complete hiring playbook and bias-reduced interview rubric for a core role.",
+    },
+    "HRIS & People Analytics": {
+        "hours": 8,
+        "practice": "Analyze headcount plans, attrition cohorts, offer acceptance rates, and time-to-fill metrics.",
+        "project": "Create an HR retention & recruiting funnel dashboard in Excel or Power BI.",
+    },
+    "Employee Relations & HR Compliance": {
+        "hours": 8,
+        "practice": "Review 30-60-90 day onboarding checklists, performance review rubrics, and documentation standards.",
+        "project": "Draft a 90-day employee onboarding playbook and manager coaching guide.",
+    },
+    "Supply Chain & Logistics": {
+        "hours": 10,
+        "practice": "Calculate Economic Order Quantity (EOQ), reorder points, safety stock, and ABC SKU tiers.",
+        "project": "Build an inventory replenishment & lead-time risk model in Excel.",
+    },
+    "Lean & Six Sigma": {
+        "hours": 8,
+        "practice": "Map a multi-step fulfillment process (value stream) and run a 5-Whys / Fishbone root-cause analysis.",
+        "project": "Document a DMAIC cycle-time reduction case study for a fulfillment or service workflow.",
+    },
+    "Vendor & Contract Management": {
+        "hours": 6,
+        "practice": "Build a weighted vendor RFP scorecard comparing unit cost, lead time, and SLA penalties.",
+        "project": "Create a quarterly supplier performance scorecard and SLA review template.",
+    },
+    "B2B Sales & Pipeline Management": {
+        "hours": 8,
+        "practice": "Practice MEDDIC/BANT discovery questions, multi-threading, and pipeline stage conversion math.",
+        "project": "Build a cold-outreach sequence and discovery call playbook for a B2B product.",
+    },
+    "Customer Success & Retention": {
+        "hours": 8,
+        "practice": "Design a customer health-score rubric combining usage, support tickets, and executive sponsorship.",
+        "project": "Create an executive QBR deck template and churn-risk intervention playbook.",
+    },
+    "CAD & Mechanical Design": {
+        "hours": 14,
+        "practice": "Model parametric multi-part assemblies with mates, interference checks, and GD&T tolerance callouts.",
+        "project": "Deliver a complete CAD assembly package with 2D manufacturing drawings and BOM.",
+    },
+    "Manufacturing & Quality Engineering": {
+        "hours": 10,
+        "practice": "Conduct a Design-for-Manufacturability (DFM) review and score failure modes using FMEA (Severity x Occurrence x Detection).",
+        "project": "Publish a part DFM cost-reduction & FMEA quality validation report.",
+    },
 }
 
 

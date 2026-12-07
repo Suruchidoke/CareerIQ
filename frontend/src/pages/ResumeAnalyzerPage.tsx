@@ -28,6 +28,12 @@ export const ResumeAnalyzerPage: React.FC = () => {
   const [error, setError] = useState<string | null>(null);
   const [success, setSuccess] = useState<string | null>(null);
   const [showRawText, setShowRawText] = useState(false);
+  const [inputMode, setInputMode] = useState<"file" | "text">("file");
+  const [pastedText, setPastedText] = useState("");
+  const [pastedLabel, setPastedLabel] = useState("Pasted Resume");
+  const [sampleResumes, setSampleResumes] = useState<
+    { id: string; label: string; target_role: string; text: string }[]
+  >([]);
 
   const loadAccountResumes = async (selectId?: number) => {
     if (!user) {
@@ -57,8 +63,39 @@ export const ResumeAnalyzerPage: React.FC = () => {
   useEffect(() => {
     document.title = "Resume Analyzer — CareerIQ";
     void loadAccountResumes();
+    void api
+      .listSampleResumes()
+      .then((list) => setSampleResumes(list))
+      .catch(() => {});
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [user]);
+
+  const handleAnalyzeText = async (textOverride?: string, labelOverride?: string, targetRole?: string) => {
+    const content = (textOverride ?? pastedText).trim();
+    if (content.length < 40) {
+      setError("Please paste at least 40 characters of resume text (or choose a sample resume).");
+      return;
+    }
+    setError(null);
+    setSuccess(null);
+    setUploading(true);
+    try {
+      const result = await api.publicResumeAnalyzeText({
+        resume_text: content,
+        filename: labelOverride || pastedLabel || "pasted_resume.txt",
+        target_role: targetRole,
+      });
+      setGuestResume(result);
+      setSelected(result);
+      setSuccess(
+        `Analyzed "${result.original_filename}". Extracted ${result.extracted_skills.length} normalized skills ready for Job Match and Skill Gap.`
+      );
+    } catch (err) {
+      setError(err instanceof ApiError ? err.message : "Could not analyze resume text.");
+    } finally {
+      setUploading(false);
+    }
+  };
 
   const handleFile = async (file: File | undefined) => {
     if (!file) return;
@@ -150,42 +187,109 @@ export const ResumeAnalyzerPage: React.FC = () => {
       {error && <Alert variant="error">{error}</Alert>}
       {success && <Alert variant="success">{success}</Alert>}
 
-      {/* Upload Dropzone */}
+      {/* Upload Dropzone or Text/Sample Tab */}
       <Card>
-        <CardBody>
-          <div
-            onDragOver={(e) => e.preventDefault()}
-            onDrop={(e) => {
-              e.preventDefault();
-              void handleFile(e.dataTransfer.files?.[0]);
-            }}
-            className="flex flex-col items-center justify-center rounded-2xl border-2 border-dashed border-slate-300 bg-slate-50/70 px-6 py-10 text-center transition-colors hover:border-blue-400"
-          >
-            <div className="mb-3 flex h-12 w-12 items-center justify-center rounded-2xl bg-blue-50 text-blue-600">
-              <UploadCloud className="h-6 w-6" />
+        <CardHeader
+          title="Analyze a Resume"
+          subtitle="Upload a PDF/DOCX file, paste resume text, or load a sample profile"
+          action={
+            <div className="inline-flex rounded-xl border border-slate-200 bg-slate-100 p-1">
+              <button
+                type="button"
+                onClick={() => setInputMode("file")}
+                className={`rounded-lg px-3.5 py-1.5 text-sm font-semibold transition-colors ${
+                  inputMode === "file" ? "bg-white text-navy-900 shadow-sm" : "text-slate-600"
+                }`}
+              >
+                Upload PDF / DOCX
+              </button>
+              <button
+                type="button"
+                onClick={() => setInputMode("text")}
+                className={`rounded-lg px-3.5 py-1.5 text-sm font-semibold transition-colors ${
+                  inputMode === "text" ? "bg-white text-navy-900 shadow-sm" : "text-slate-600"
+                }`}
+              >
+                Paste Text or Sample
+              </button>
             </div>
-            <p className="text-base font-semibold text-navy-900">
-              Drag & drop your PDF or DOCX resume here
-            </p>
-            <p className="mt-1 text-sm text-slate-500">
-              Max size 5 MB · Scanned image-only PDFs without selectable text are not supported
-            </p>
-            <input
-              ref={fileInputRef}
-              type="file"
-              accept=".pdf,.docx,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
-              className="hidden"
-              onChange={(e) => void handleFile(e.target.files?.[0])}
-            />
-            <Button
-              className="mt-5"
-              size="lg"
-              loading={uploading}
-              onClick={() => fileInputRef.current?.click()}
+          }
+        />
+        <CardBody>
+          {inputMode === "file" ? (
+            <div
+              onDragOver={(e) => e.preventDefault()}
+              onDrop={(e) => {
+                e.preventDefault();
+                void handleFile(e.dataTransfer.files?.[0]);
+              }}
+              className="flex flex-col items-center justify-center rounded-2xl border-2 border-dashed border-slate-300 bg-slate-50/70 px-6 py-10 text-center transition-colors hover:border-blue-400"
             >
-              Choose PDF or DOCX File
-            </Button>
-          </div>
+              <div className="mb-3 flex h-12 w-12 items-center justify-center rounded-2xl bg-blue-50 text-blue-600">
+                <UploadCloud className="h-6 w-6" />
+              </div>
+              <p className="text-base font-semibold text-navy-900">
+                Drag & drop your PDF or DOCX resume here
+              </p>
+              <p className="mt-1 text-sm text-slate-500">
+                Max size 5 MB · Scanned image-only PDFs without selectable text are not supported
+              </p>
+              <input
+                ref={fileInputRef}
+                type="file"
+                accept=".pdf,.docx,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+                className="hidden"
+                onChange={(e) => void handleFile(e.target.files?.[0])}
+              />
+              <Button
+                className="mt-5"
+                size="lg"
+                loading={uploading}
+                onClick={() => fileInputRef.current?.click()}
+              >
+                Choose PDF or DOCX File
+              </Button>
+            </div>
+          ) : (
+            <div className="space-y-4">
+              {sampleResumes.length > 0 && (
+                <div className="flex flex-wrap items-center gap-2.5">
+                  <span className="text-sm font-semibold text-slate-700">Try a sample resume:</span>
+                  {sampleResumes.map((sr) => (
+                    <Button
+                      key={sr.id}
+                      type="button"
+                      variant="outline"
+                      size="sm"
+                      onClick={() => {
+                        setPastedText(sr.text);
+                        setPastedLabel(sr.label);
+                        void handleAnalyzeText(sr.text, sr.label, sr.target_role);
+                      }}
+                    >
+                      {sr.label}
+                    </Button>
+                  ))}
+                </div>
+              )}
+              <textarea
+                rows={7}
+                value={pastedText}
+                onChange={(e) => setPastedText(e.target.value)}
+                placeholder="Paste your resume sections (Summary, Education, Experience, Projects, Skills) here..."
+                className="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm"
+              />
+              <div className="flex justify-end">
+                <Button
+                  size="lg"
+                  loading={uploading}
+                  onClick={() => void handleAnalyzeText()}
+                >
+                  Analyze Pasted Resume
+                </Button>
+              </div>
+            </div>
+          )}
         </CardBody>
       </Card>
 

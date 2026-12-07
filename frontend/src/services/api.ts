@@ -158,10 +158,19 @@ export const api = {
     }>("/api/plans"),
 
   // Guest / Public Tools (No Login Required)
-  listJobListings: (query?: string) =>
-    request<JobListingsResponse>(
-      query ? `/api/public/jobs/listings?q=${encodeURIComponent(query)}` : "/api/public/jobs/listings"
-    ),
+  listJobListings: (query?: string, source: "auto" | "live" | "sample" = "auto") => {
+    const params = new URLSearchParams();
+    if (query) params.set("q", query);
+    if (source) params.set("source", source);
+    return request<JobListingsResponse>(`/api/public/jobs/listings?${params.toString()}`);
+  },
+  listSampleResumes: () =>
+    request<{ id: string; label: string; target_role: string; text: string }[]>("/api/public/sample-resumes"),
+  publicResumeAnalyzeText: (payload: { resume_text: string; filename?: string; target_role?: string }) =>
+    request<GuestResumeAnalysis>("/api/public/resume-analyze-text", {
+      method: "POST",
+      body: JSON.stringify(payload),
+    }),
   publicResumeAnalyze: (file: File, targetRole?: string) => {
     const formData = new FormData();
     formData.append("file", file);

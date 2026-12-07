@@ -1,0 +1,22 @@
+ELENA GOMEZ (SAMPLE RESUME)
+Austin, TX | elena.gomez.sample@example.com
+
+SUMMARY
+Growth-oriented Marketing graduate experienced in SEO, Google Ads, copywriting, HubSpot CRM lifecycle campaigns, and funnel analytics.
+
+EDUCATION
+B.B.A. in Marketing, Lone Star University (2025)
+Relevant Coursework: Consumer Behavior, Digital Marketing Strategy, Marketing Analytics, Brand Management
+
+EXPERIENCE
+Digital Marketing Intern, BrightLeaf Wellness (2024 - 2025)
+- Executed keyword research and on-page SEO updates that grew organic blog traffic by 38% over 5 months.
+- Managed A/B tested landing pages, copywriting, and Google Ads / Meta Ads campaigns while tracking ROAS and CAC in Google Analytics.
+- Built segmented email lead-nurturing workflows in HubSpot CRM improving trial-to-paid conversion by 14%.
+
+PROJECTS
+D2C Acquisition Funnel & Retention Audit
+- Analyzed acquisition channel CAC, LTV, and email open rates in Excel and Google Analytics.
+
+SKILLS
+SEO & Search Marketing, Content & Copywriting, Paid Media & Social Campaigns, CRM & Lifecycle Automation, Product Analytics, Excel, Communication & Storytelling

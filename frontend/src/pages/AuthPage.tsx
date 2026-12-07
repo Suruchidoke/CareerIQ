@@ -13,7 +13,7 @@ export const AuthPage: React.FC = () => {
   const isDemoHint = searchParams.get("demo") === "1";
 
   const [mode, setMode] = useState<"login" | "register">(initialMode);
-  const [email, setEmail] = useState(isDemoHint ? "demo@careeriq.local" : "");
+  const [email, setEmail] = useState(isDemoHint ? "demo@example.com" : "");
   const [fullName, setFullName] = useState("");
   const [password, setPassword] = useState(isDemoHint ? "DemoCareerIQ2026!" : "");
   const [error, setError] = useState<string | null>(null);
@@ -68,7 +68,7 @@ export const AuthPage: React.FC = () => {
     setError(null);
     setSubmitting(true);
     try {
-      await login("demo@careeriq.local", "DemoCareerIQ2026!");
+      await login("demo@example.com", "DemoCareerIQ2026!");
       navigate("/dashboard");
     } catch (err) {
       setError(err instanceof ApiError ? err.message : "Could not sign into demo account.");
@@ -202,7 +202,7 @@ export const AuthPage: React.FC = () => {
                 Sign In with Sample Demo Account
               </Button>
               <p className="mt-2.5 text-xs text-center text-slate-500">
-                Demo account (`demo@careeriq.local`) contains clearly labelled sample data.
+                Demo account (`demo@example.com`) contains clearly labelled sample data.
               </p>
             </div>
           </CardBody>

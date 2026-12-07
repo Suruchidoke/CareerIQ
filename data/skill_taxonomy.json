@@ -1,282 +1,107 @@
 [
-  {
-    "canonical_name": "Python",
-    "category": "Programming",
-    "aliases": ["python", "python programming", "python3", "py", "python 3"],
-    "description": "General-purpose programming language widely used in data science, backend engineering, and automation.",
-    "difficulty_weight": 1.2
-  },
-  {
-    "canonical_name": "SQL",
-    "category": "Data & Databases",
-    "aliases": ["sql", "structured query language", "tsql", "t-sql", "pl/sql", "sql queries"],
-    "description": "Query language for relational databases, analytical aggregations, and data extraction.",
-    "difficulty_weight": 1.1
-  },
-  {
-    "canonical_name": "PostgreSQL",
-    "category": "Data & Databases",
-    "aliases": ["postgresql", "postgres", "psql"],
-    "description": "Open-source object-relational database system.",
-    "difficulty_weight": 1.1
-  },
-  {
-    "canonical_name": "Pandas",
-    "category": "Data Science",
-    "aliases": ["pandas", "pd", "dataframe"],
-    "description": "Python library for tabular data manipulation and exploratory data analysis.",
-    "difficulty_weight": 1.1
-  },
-  {
-    "canonical_name": "NumPy",
-    "category": "Data Science",
-    "aliases": ["numpy", "np", "numerical python"],
-    "description": "Python library for numerical computing and multidimensional arrays.",
-    "difficulty_weight": 1.1
-  },
-  {
-    "canonical_name": "scikit-learn",
-    "category": "Machine Learning",
-    "aliases": ["scikit-learn", "sklearn", "scikit learn"],
-    "description": "Python machine learning library for classification, regression, clustering, and preprocessing.",
-    "difficulty_weight": 1.3
-  },
-  {
-    "canonical_name": "Machine Learning",
-    "category": "Machine Learning",
-    "aliases": ["machine learning", "ml", "supervised learning", "unsupervised learning", "predictive modeling"],
-    "description": "Building predictive and pattern-discovery models from data.",
-    "difficulty_weight": 1.5
-  },
-  {
-    "canonical_name": "Deep Learning",
-    "category": "Machine Learning",
-    "aliases": ["deep learning", "dl", "neural networks", "ann", "cnn", "rnn"],
-    "description": "Multi-layer neural network modeling for vision, language, and complex tabular tasks.",
-    "difficulty_weight": 1.6
-  },
-  {
-    "canonical_name": "PyTorch",
-    "category": "Machine Learning",
-    "aliases": ["pytorch", "torch"],
-    "description": "Deep learning framework with dynamic computation graphs.",
-    "difficulty_weight": 1.5
-  },
-  {
-    "canonical_name": "TensorFlow",
-    "category": "Machine Learning",
-    "aliases": ["tensorflow", "tf", "keras"],
-    "description": "End-to-end machine learning and deep learning platform.",
-    "difficulty_weight": 1.5
-  },
-  {
-    "canonical_name": "Natural Language Processing",
-    "category": "Machine Learning",
-    "aliases": ["natural language processing", "nlp", "text mining", "text analytics", "spacy", "nltk"],
-    "description": "Extracting structured insights and meaning from human language text.",
-    "difficulty_weight": 1.5
-  },
-  {
-    "canonical_name": "Statistics",
-    "category": "Mathematics & Analytics",
-    "aliases": ["statistics", "statistical analysis", "hypothesis testing", "probability", "a/b testing", "ab testing", "inferential statistics"],
-    "description": "Quantitative reasoning, distributions, hypothesis testing, and experimentation.",
-    "difficulty_weight": 1.3
-  },
-  {
-    "canonical_name": "Data Visualization",
-    "category": "Analytics & BI",
-    "aliases": ["data visualization", "data viz", "matplotlib", "seaborn", "plotly", "storytelling with data"],
-    "description": "Communicating analytical findings through clear charts and dashboards.",
-    "difficulty_weight": 1.0
-  },
-  {
-    "canonical_name": "Tableau",
-    "category": "Analytics & BI",
-    "aliases": ["tableau", "tableau desktop", "tableau server"],
-    "description": "Interactive business intelligence and visual analytics platform.",
-    "difficulty_weight": 1.1
-  },
-  {
-    "canonical_name": "Power BI",
-    "category": "Analytics & BI",
-    "aliases": ["power bi", "powerbi", "dax", "power query"],
-    "description": "Microsoft business analytics suite for interactive reporting and DAX modeling.",
-    "difficulty_weight": 1.1
-  },
-  {
-    "canonical_name": "Excel",
-    "category": "Analytics & BI",
-    "aliases": ["excel", "microsoft excel", "ms excel", "spreadsheets", "pivot tables", "vlookup"],
-    "description": "Spreadsheet analysis, pivot tables, financial/operational modeling.",
-    "difficulty_weight": 0.9
-  },
-  {
-    "canonical_name": "Data Cleaning",
-    "category": "Data Science",
-    "aliases": ["data cleaning", "data wrangling", "data munging", "data preparation", "eda", "exploratory data analysis"],
-    "description": "Detecting anomalies, handling missing values, and preparing clean analytical datasets.",
-    "difficulty_weight": 1.0
-  },
-  {
-    "canonical_name": "Feature Engineering",
-    "category": "Machine Learning",
-    "aliases": ["feature engineering", "feature selection", "dimensionality reduction"],
-    "description": "Transforming raw data into informative model predictors.",
-    "difficulty_weight": 1.3
-  },
-  {
-    "canonical_name": "ETL & Data Pipelines",
-    "category": "Data Engineering",
-    "aliases": ["etl", "elt", "data pipelines", "data ingestion", "airflow", "apache airflow", "dbt"],
-    "description": "Building reliable extract, transform, and load workflows.",
-    "difficulty_weight": 1.4
-  },
-  {
-    "canonical_name": "Apache Spark",
-    "category": "Data Engineering",
-    "aliases": ["spark", "apache spark", "pyspark"],
-    "description": "Distributed big data processing engine.",
-    "difficulty_weight": 1.5
-  },
-  {
-    "canonical_name": "Data Warehousing",
-    "category": "Data Engineering",
-    "aliases": ["data warehousing", "data warehouse", "snowflake", "bigquery", "redshift", "dimensional modeling"],
-    "description": "Designing analytical schemas (star/snowflake) and cloud data warehouses.",
-    "difficulty_weight": 1.3
-  },
-  {
-    "canonical_name": "Docker",
-    "category": "Cloud & DevOps",
-    "aliases": ["docker", "containers", "containerization", "dockerfile"],
-    "description": "Packaging applications and ML services into reproducible containers.",
-    "difficulty_weight": 1.2
-  },
-  {
-    "canonical_name": "Kubernetes",
-    "category": "Cloud & DevOps",
-    "aliases": ["kubernetes", "k8s", "container orchestration"],
-    "description": "Automated deployment, scaling, and management of containerized workloads.",
-    "difficulty_weight": 1.5
-  },
-  {
-    "canonical_name": "Cloud Platforms (AWS/GCP/Azure)",
-    "category": "Cloud & DevOps",
-    "aliases": ["aws", "amazon web services", "gcp", "google cloud", "azure", "cloud computing"],
-    "description": "Deploying, storing, and scaling data and software systems on major cloud providers.",
-    "difficulty_weight": 1.3
-  },
-  {
-    "canonical_name": "MLOps",
-    "category": "Machine Learning",
-    "aliases": ["mlops", "model deployment", "model monitoring", "mlflow", "ci/cd for ml"],
-    "description": "Operationalizing, versioning, serving, and monitoring machine learning models.",
-    "difficulty_weight": 1.5
-  },
-  {
-    "canonical_name": "FastAPI",
-    "category": "Backend & APIs",
-    "aliases": ["fastapi", "rest api", "restful apis", "api development", "pydantic"],
-    "description": "High-performance Python web framework for building typed REST APIs.",
-    "difficulty_weight": 1.2
-  },
-  {
-    "canonical_name": "Git",
-    "category": "Software Engineering",
-    "aliases": ["git", "github", "gitlab", "version control"],
-    "description": "Distributed source code version control and collaborative branching workflows.",
-    "difficulty_weight": 0.9
-  },
-  {
-    "canonical_name": "TypeScript",
-    "category": "Programming",
-    "aliases": ["typescript", "ts"],
-    "description": "Statically typed superset of JavaScript for scalable web applications.",
-    "difficulty_weight": 1.2
-  },
-  {
-    "canonical_name": "JavaScript",
-    "category": "Programming",
-    "aliases": ["javascript", "js", "es6", "ecmascript"],
-    "description": "Core programming language of interactive web applications.",
-    "difficulty_weight": 1.1
-  },
-  {
-    "canonical_name": "React",
-    "category": "Frontend",
-    "aliases": ["react", "reactjs", "react.js", "next.js", "nextjs"],
-    "description": "Component-based UI library for building modern web interfaces.",
-    "difficulty_weight": 1.2
-  },
-  {
-    "canonical_name": "HTML & CSS",
-    "category": "Frontend",
-    "aliases": ["html", "css", "tailwind", "tailwind css", "html5", "css3"],
-    "description": "Semantic web markup, responsive layouts, and modern styling.",
-    "difficulty_weight": 0.9
-  },
-  {
-    "canonical_name": "System Design",
-    "category": "Software Engineering",
-    "aliases": ["system design", "software architecture", "distributed systems", "microservices"],
-    "description": "Architecting reliable, scalable, maintainable software systems.",
-    "difficulty_weight": 1.5
-  },
-  {
-    "canonical_name": "Data Structures & Algorithms",
-    "category": "Software Engineering",
-    "aliases": ["data structures", "algorithms", "dsa", "problem solving", "leetcode"],
-    "description": "Algorithmic complexity analysis and foundational computer science structures.",
-    "difficulty_weight": 1.4
-  },
-  {
-    "canonical_name": "Automated Testing",
-    "category": "Software Engineering",
-    "aliases": ["pytest", "unit testing", "integration testing", "automated testing", "tdd", "jest"],
-    "description": "Writing repeatable automated tests to verify correctness and prevent regressions.",
-    "difficulty_weight": 1.1
-  },
-  {
-    "canonical_name": "CI/CD",
-    "category": "Cloud & DevOps",
-    "aliases": ["ci/cd", "github actions", "jenkins", "continuous integration", "continuous deployment"],
-    "description": "Automated build, test, and deployment pipelines.",
-    "difficulty_weight": 1.2
-  },
-  {
-    "canonical_name": "Business Analysis",
-    "category": "Business & Product",
-    "aliases": ["business analysis", "requirements gathering", "stakeholder management", "kpi", "kpis", "okr"],
-    "description": "Translating business objectives into measurable requirements, metrics, and insights.",
-    "difficulty_weight": 1.1
-  },
-  {
-    "canonical_name": "Product Analytics",
-    "category": "Analytics & BI",
-    "aliases": ["product analytics", "funnel analysis", "cohort analysis", "retention analysis"],
-    "description": "Measuring user journeys, conversion funnels, and feature adoption.",
-    "difficulty_weight": 1.2
-  },
-  {
-    "canonical_name": "Communication & Storytelling",
-    "category": "Professional Skills",
-    "aliases": ["communication", "presentation", "stakeholder communication", "technical writing", "cross-functional collaboration"],
-    "description": "Explaining technical tradeoffs and analytical insights clearly to non-technical audiences.",
-    "difficulty_weight": 1.0
-  },
-  {
-    "canonical_name": "Linear Algebra & Calculus",
-    "category": "Mathematics & Analytics",
-    "aliases": ["linear algebra", "calculus", "optimization", "matrix algebra"],
-    "description": "Mathematical foundations behind machine learning optimization and embeddings.",
-    "difficulty_weight": 1.4
-  },
-  {
-    "canonical_name": "R",
-    "category": "Programming",
-    "aliases": ["r programming", "rstudio", "tidyverse", "ggplot2"],
-    "description": "Statistical computing language widely used in academic and analytical research.",
-    "difficulty_weight": 1.2
-  }
+  {"canonical_name": "Python", "category": "Programming", "aliases": ["python", "python programming", "python3", "py", "python 3"], "description": "General-purpose programming language widely used in data science, backend engineering, and automation.", "difficulty_weight": 1.2},
+  {"canonical_name": "TypeScript", "category": "Programming", "aliases": ["typescript", "ts"], "description": "Statically typed superset of JavaScript for scalable web and Node.js applications.", "difficulty_weight": 1.2},
+  {"canonical_name": "JavaScript", "category": "Programming", "aliases": ["javascript", "js", "es6", "ecmascript"], "description": "Core programming language of interactive web applications and Node.js services.", "difficulty_weight": 1.1},
+  {"canonical_name": "Java", "category": "Programming", "aliases": ["java", "java 17", "java 21", "jvm"], "description": "Object-oriented programming language used in enterprise backends and distributed systems.", "difficulty_weight": 1.3},
+  {"canonical_name": "Go", "category": "Programming", "aliases": ["golang", "go programming"], "description": "Compiled, concurrent systems and cloud-native backend language.", "difficulty_weight": 1.3},
+  {"canonical_name": "C++", "category": "Programming", "aliases": ["c++", "cpp", "c/c++"], "description": "High-performance systems and low-latency computing language.", "difficulty_weight": 1.5},
+  {"canonical_name": "C#", "category": "Programming", "aliases": ["c#", "csharp", ".net", "dotnet", "asp.net"], "description": "Microsoft ecosystem language for enterprise web services and APIs.", "difficulty_weight": 1.3},
+  {"canonical_name": "R", "category": "Programming", "aliases": ["r programming", "rstudio", "tidyverse", "ggplot2"], "description": "Statistical computing language widely used in academic and analytical research.", "difficulty_weight": 1.2},
+  {"canonical_name": "Scala", "category": "Programming", "aliases": ["scala"], "description": "JVM functional/object language used heavily with Apache Spark.", "difficulty_weight": 1.4},
+  {"canonical_name": "Bash & Linux", "category": "Cloud & DevOps", "aliases": ["bash", "shell scripting", "linux", "unix", "cli"], "description": "Command-line automation, process management, and Linux server administration.", "difficulty_weight": 1.1},
+
+  {"canonical_name": "SQL", "category": "Data & Databases", "aliases": ["sql", "structured query language", "tsql", "t-sql", "pl/sql", "sql queries"], "description": "Query language for relational databases, analytical aggregations, and data extraction.", "difficulty_weight": 1.1},
+  {"canonical_name": "PostgreSQL", "category": "Data & Databases", "aliases": ["postgresql", "postgres", "psql"], "description": "Open-source object-relational database system.", "difficulty_weight": 1.1},
+  {"canonical_name": "MySQL", "category": "Data & Databases", "aliases": ["mysql", "mariadb"], "description": "Popular open-source relational database for web applications.", "difficulty_weight": 1.0},
+  {"canonical_name": "MongoDB", "category": "Data & Databases", "aliases": ["mongodb", "mongo", "nosql", "document database"], "description": "Document-oriented NoSQL database.", "difficulty_weight": 1.1},
+  {"canonical_name": "Redis", "category": "Data & Databases", "aliases": ["redis", "in-memory cache", "caching"], "description": "In-memory key-value store for caching, sessions, and message queues.", "difficulty_weight": 1.2},
+
+  {"canonical_name": "Pandas", "category": "Data Science", "aliases": ["pandas", "pd", "dataframe"], "description": "Python library for tabular data manipulation and exploratory data analysis.", "difficulty_weight": 1.1},
+  {"canonical_name": "NumPy", "category": "Data Science", "aliases": ["numpy", "np", "numerical python"], "description": "Python library for numerical computing and multidimensional arrays.", "difficulty_weight": 1.1},
+  {"canonical_name": "Data Cleaning", "category": "Data Science", "aliases": ["data cleaning", "data wrangling", "data munging", "data preparation", "eda", "exploratory data analysis"], "description": "Detecting anomalies, handling missing values, and preparing clean analytical datasets.", "difficulty_weight": 1.0},
+  {"canonical_name": "Statistics", "category": "Mathematics & Analytics", "aliases": ["statistics", "statistical analysis", "hypothesis testing", "probability", "a/b testing", "ab testing", "inferential statistics"], "description": "Quantitative reasoning, distributions, hypothesis testing, and experimentation.", "difficulty_weight": 1.3},
+  {"canonical_name": "Linear Algebra & Calculus", "category": "Mathematics & Analytics", "aliases": ["linear algebra", "calculus", "optimization", "matrix algebra"], "description": "Mathematical foundations behind machine learning optimization and embeddings.", "difficulty_weight": 1.4},
+
+  {"canonical_name": "scikit-learn", "category": "Machine Learning", "aliases": ["scikit-learn", "sklearn", "scikit learn"], "description": "Python machine learning library for classification, regression, clustering, and preprocessing.", "difficulty_weight": 1.3},
+  {"canonical_name": "Machine Learning", "category": "Machine Learning", "aliases": ["machine learning", "ml", "supervised learning", "unsupervised learning", "predictive modeling"], "description": "Building predictive and pattern-discovery models from data.", "difficulty_weight": 1.5},
+  {"canonical_name": "Deep Learning", "category": "Machine Learning", "aliases": ["deep learning", "dl", "neural networks", "ann", "cnn", "rnn", "transformers"], "description": "Multi-layer neural network modeling for vision, language, and complex tabular tasks.", "difficulty_weight": 1.6},
+  {"canonical_name": "PyTorch", "category": "Machine Learning", "aliases": ["pytorch", "torch"], "description": "Deep learning framework with dynamic computation graphs.", "difficulty_weight": 1.5},
+  {"canonical_name": "TensorFlow", "category": "Machine Learning", "aliases": ["tensorflow", "tf", "keras"], "description": "End-to-end machine learning and deep learning platform.", "difficulty_weight": 1.5},
+  {"canonical_name": "Natural Language Processing", "category": "Machine Learning", "aliases": ["natural language processing", "nlp", "text mining", "text analytics", "spacy", "nltk", "hugging face"], "description": "Extracting structured insights and meaning from human language text.", "difficulty_weight": 1.5},
+  {"canonical_name": "Computer Vision", "category": "Machine Learning", "aliases": ["computer vision", "opencv", "image classification", "object detection", "yolo"], "description": "Extracting structured understanding from images and video streams.", "difficulty_weight": 1.5},
+  {"canonical_name": "LLMs & RAG", "category": "Machine Learning", "aliases": ["llm", "llms", "large language models", "rag", "retrieval augmented generation", "prompt engineering", "langchain", "vector database"], "description": "Building, evaluating, and grounding large language model applications with retrieval.", "difficulty_weight": 1.5},
+  {"canonical_name": "Feature Engineering", "category": "Machine Learning", "aliases": ["feature engineering", "feature selection", "dimensionality reduction"], "description": "Transforming raw data into informative model predictors.", "difficulty_weight": 1.3},
+  {"canonical_name": "MLOps", "category": "Machine Learning", "aliases": ["mlops", "model deployment", "model monitoring", "mlflow", "ci/cd for ml", "model serving"], "description": "Operationalizing, versioning, serving, and monitoring machine learning models.", "difficulty_weight": 1.5},
+
+  {"canonical_name": "Data Visualization", "category": "Analytics & BI", "aliases": ["data visualization", "data viz", "matplotlib", "seaborn", "plotly", "storytelling with data"], "description": "Communicating analytical findings through clear charts and dashboards.", "difficulty_weight": 1.0},
+  {"canonical_name": "Tableau", "category": "Analytics & BI", "aliases": ["tableau", "tableau desktop", "tableau server"], "description": "Interactive business intelligence and visual analytics platform.", "difficulty_weight": 1.1},
+  {"canonical_name": "Power BI", "category": "Analytics & BI", "aliases": ["power bi", "powerbi", "dax", "power query"], "description": "Microsoft business analytics suite for interactive reporting and DAX modeling.", "difficulty_weight": 1.1},
+  {"canonical_name": "Looker", "category": "Analytics & BI", "aliases": ["looker", "lookml", "looker studio"], "description": "Semantic BI and dashboarding platform using LookML.", "difficulty_weight": 1.2},
+  {"canonical_name": "Excel", "category": "Analytics & BI", "aliases": ["excel", "microsoft excel", "ms excel", "spreadsheets", "pivot tables", "vlookup", "xlookup"], "description": "Spreadsheet analysis, pivot tables, and financial/operational modeling.", "difficulty_weight": 0.9},
+  {"canonical_name": "Product Analytics", "category": "Analytics & BI", "aliases": ["product analytics", "funnel analysis", "cohort analysis", "retention analysis", "mixpanel", "amplitude", "google analytics"], "description": "Measuring user journeys, conversion funnels, and feature adoption.", "difficulty_weight": 1.2},
+
+  {"canonical_name": "ETL & Data Pipelines", "category": "Data Engineering", "aliases": ["etl", "elt", "data pipelines", "data ingestion", "airflow", "apache airflow"], "description": "Building reliable extract, transform, and load workflows.", "difficulty_weight": 1.4},
+  {"canonical_name": "dbt", "category": "Data Engineering", "aliases": ["dbt", "dbt core", "dbt cloud", "analytics engineering"], "description": "SQL-first data transformation framework with testing and lineage.", "difficulty_weight": 1.3},
+  {"canonical_name": "Apache Spark", "category": "Data Engineering", "aliases": ["spark", "apache spark", "pyspark", "databricks"], "description": "Distributed big data processing engine and lakehouse workflows.", "difficulty_weight": 1.5},
+  {"canonical_name": "Apache Kafka", "category": "Data Engineering", "aliases": ["kafka", "apache kafka", "event streaming", "pubsub"], "description": "Distributed event streaming platform for real-time data pipelines.", "difficulty_weight": 1.5},
+  {"canonical_name": "Data Warehousing", "category": "Data Engineering", "aliases": ["data warehousing", "data warehouse", "snowflake", "bigquery", "redshift", "dimensional modeling", "star schema"], "description": "Designing analytical schemas and cloud data warehouses.", "difficulty_weight": 1.3},
+
+  {"canonical_name": "Docker", "category": "Cloud & DevOps", "aliases": ["docker", "containers", "containerization", "dockerfile", "docker compose"], "description": "Packaging applications and ML services into reproducible containers.", "difficulty_weight": 1.2},
+  {"canonical_name": "Kubernetes", "category": "Cloud & DevOps", "aliases": ["kubernetes", "k8s", "helm", "container orchestration"], "description": "Automated deployment, scaling, and management of containerized workloads.", "difficulty_weight": 1.5},
+  {"canonical_name": "Terraform & IaC", "category": "Cloud & DevOps", "aliases": ["terraform", "infrastructure as code", "iac", "cloudformation", "pulumi"], "description": "Declarative provisioning and versioning of cloud infrastructure.", "difficulty_weight": 1.4},
+  {"canonical_name": "Cloud Platforms (AWS/GCP/Azure)", "category": "Cloud & DevOps", "aliases": ["aws", "amazon web services", "gcp", "google cloud", "azure", "cloud computing", "s3", "ec2", "lambda"], "description": "Deploying, storing, and scaling data and software systems on major cloud providers.", "difficulty_weight": 1.3},
+  {"canonical_name": "CI/CD", "category": "Cloud & DevOps", "aliases": ["ci/cd", "github actions", "jenkins", "gitlab ci", "continuous integration", "continuous deployment"], "description": "Automated build, test, and deployment pipelines.", "difficulty_weight": 1.2},
+  {"canonical_name": "Observability & Monitoring", "category": "Cloud & DevOps", "aliases": ["prometheus", "grafana", "datadog", "observability", "logging", "monitoring"], "description": "Metrics, logs, tracing, and alerting for production services.", "difficulty_weight": 1.3},
+
+  {"canonical_name": "React", "category": "Frontend", "aliases": ["react", "reactjs", "react.js", "next.js", "nextjs"], "description": "Component-based UI library for building modern web interfaces.", "difficulty_weight": 1.2},
+  {"canonical_name": "HTML & CSS", "category": "Frontend", "aliases": ["html", "css", "tailwind", "tailwind css", "html5", "css3", "sass"], "description": "Semantic web markup, responsive layouts, and modern styling.", "difficulty_weight": 0.9},
+  {"canonical_name": "Web Accessibility (a11y)", "category": "Frontend", "aliases": ["accessibility", "a11y", "wcag", "aria"], "description": "Designing keyboard-friendly, screen-reader compatible web interfaces.", "difficulty_weight": 1.1},
+  {"canonical_name": "Frontend State & Performance", "category": "Frontend", "aliases": ["redux", "zustand", "react query", "tanstack query", "web vitals", "vite", "webpack"], "description": "Managing client/server state, caching, and bundle performance.", "difficulty_weight": 1.3},
+
+  {"canonical_name": "FastAPI", "category": "Backend & APIs", "aliases": ["fastapi", "pydantic", "uvicorn"], "description": "High-performance Python web framework for building typed REST APIs.", "difficulty_weight": 1.2},
+  {"canonical_name": "Django & Flask", "category": "Backend & APIs", "aliases": ["django", "flask", "django rest framework", "drf"], "description": "Python web frameworks for server-rendered and RESTful applications.", "difficulty_weight": 1.2},
+  {"canonical_name": "Node.js & Express", "category": "Backend & APIs", "aliases": ["node.js", "nodejs", "express", "expressjs", "nestjs"], "description": "Server-side JavaScript/TypeScript runtime and web frameworks.", "difficulty_weight": 1.2},
+  {"canonical_name": "Spring Boot", "category": "Backend & APIs", "aliases": ["spring boot", "spring", "spring framework"], "description": "Java framework for production microservices and APIs.", "difficulty_weight": 1.4},
+  {"canonical_name": "REST & GraphQL APIs", "category": "Backend & APIs", "aliases": ["rest api", "restful apis", "api development", "graphql", "openapi", "swagger"], "description": "Designing versioned, documented, and predictable service interfaces.", "difficulty_weight": 1.2},
+  {"canonical_name": "Authentication & Web Security", "category": "Security & Quality", "aliases": ["oauth", "oauth2", "jwt", "owasp", "rbac", "web security", "encryption"], "description": "Implementing secure sessions, authorization, and OWASP protections.", "difficulty_weight": 1.3},
+
+  {"canonical_name": "Git", "category": "Software Engineering", "aliases": ["git", "github", "gitlab", "bitbucket", "version control"], "description": "Distributed source code version control and collaborative branching workflows.", "difficulty_weight": 0.9},
+  {"canonical_name": "System Design", "category": "Software Engineering", "aliases": ["system design", "software architecture", "distributed systems", "microservices", "load balancing"], "description": "Architecting reliable, scalable, maintainable software systems.", "difficulty_weight": 1.5},
+  {"canonical_name": "Data Structures & Algorithms", "category": "Software Engineering", "aliases": ["data structures", "algorithms", "dsa", "problem solving", "complexity analysis"], "description": "Algorithmic complexity analysis and foundational computer science structures.", "difficulty_weight": 1.4},
+  {"canonical_name": "Automated Testing", "category": "Security & Quality", "aliases": ["pytest", "unit testing", "integration testing", "automated testing", "tdd", "jest", "vitest"], "description": "Writing repeatable automated tests to verify correctness and prevent regressions.", "difficulty_weight": 1.1},
+  {"canonical_name": "End-to-End QA Automation", "category": "Security & Quality", "aliases": ["playwright", "cypress", "selenium", "e2e testing", "qa automation", "api testing", "postman"], "description": "Automating browser, regression, and contract testing workflows.", "difficulty_weight": 1.2},
+
+  {"canonical_name": "Business Analysis", "category": "Business & Product", "aliases": ["business analysis", "requirements gathering", "stakeholder management", "kpi", "kpis", "okr"], "description": "Translating business objectives into measurable requirements, metrics, and insights.", "difficulty_weight": 1.1},
+  {"canonical_name": "Agile & Product Delivery", "category": "Business & Product", "aliases": ["agile", "scrum", "kanban", "jira", "sprint planning", "product roadmap"], "description": "Iterative planning, backlog prioritization, and cross-functional delivery.", "difficulty_weight": 0.9},
+  {"canonical_name": "Communication & Storytelling", "category": "Professional Skills", "aliases": ["communication", "presentation", "stakeholder communication", "technical writing", "cross-functional collaboration"], "description": "Explaining technical tradeoffs and analytical insights clearly to non-technical audiences.", "difficulty_weight": 1.0},
+
+  {"canonical_name": "Financial Modeling & Valuation", "category": "Finance & Accounting", "aliases": ["financial modeling", "dcf", "valuation", "3-statement modeling", "fp&a", "forecasting", "sensitivity analysis"], "description": "Building dynamic financial projections, DCF models, and scenario analyses.", "difficulty_weight": 1.4},
+  {"canonical_name": "Accounting & GAAP", "category": "Finance & Accounting", "aliases": ["accounting", "gaap", "ifrs", "general ledger", "reconciliation", "accounts payable", "accounts receivable", "audit", "bookkeeping"], "description": "Preparing financial statements, journal entries, reconciliations, and audit-ready records.", "difficulty_weight": 1.3},
+  {"canonical_name": "Budgeting & Variance Analysis", "category": "Finance & Accounting", "aliases": ["budgeting", "variance analysis", "cost accounting", "p&l", "profit and loss", "cash flow"], "description": "Tracking departmental budgets, actual-vs-plan variances, and working capital.", "difficulty_weight": 1.2},
+  {"canonical_name": "Risk & Compliance", "category": "Finance & Accounting", "aliases": ["risk management", "compliance", "sox", "internal controls", "kyc", "aml", "regulatory compliance"], "description": "Evaluating financial/operational controls and ensuring regulatory adherence.", "difficulty_weight": 1.3},
+
+  {"canonical_name": "SEO & Search Marketing", "category": "Marketing & Growth", "aliases": ["seo", "sem", "search engine optimization", "google ads", "ppc", "keyword research", "organic growth"], "description": "Driving qualified search traffic through technical/on-page SEO and paid search.", "difficulty_weight": 1.1},
+  {"canonical_name": "Content & Copywriting", "category": "Marketing & Growth", "aliases": ["copywriting", "content marketing", "content strategy", "editorial", "brand messaging", "email marketing"], "description": "Crafting persuasive landing pages, lifecycle emails, and multi-channel campaigns.", "difficulty_weight": 1.0},
+  {"canonical_name": "Paid Media & Social Campaigns", "category": "Marketing & Growth", "aliases": ["paid social", "meta ads", "linkedin ads", "performance marketing", "campaign management", "roas", "cac"], "description": "Planning, optimizing, and measuring paid acquisition across digital channels.", "difficulty_weight": 1.2},
+  {"canonical_name": "CRM & Lifecycle Automation", "category": "Marketing & Growth", "aliases": ["crm", "hubspot", "salesforce", "marketo", "mailchimp", "lead nurturing", "lifecycle marketing"], "description": "Managing customer pipelines, lead scoring, and automated retention journeys.", "difficulty_weight": 1.1},
+
+  {"canonical_name": "Product Management", "category": "Business & Product", "aliases": ["product management", "product strategy", "prd", "user stories", "prioritization", "go-to-market", "gtm"], "description": "Defining product vision, prioritizing roadmaps, and shipping customer value.", "difficulty_weight": 1.4},
+  {"canonical_name": "UX Research & Prototyping", "category": "Business & Product", "aliases": ["ux research", "user interviews", "usability testing", "figma", "wireframing", "customer discovery"], "description": "Validating customer pain points via interviews, usability tests, and prototypes.", "difficulty_weight": 1.2},
+  {"canonical_name": "Project Management", "category": "Business & Product", "aliases": ["project management", "pmp", "asana", "monday.com", "risk register", "milestone planning", "resource allocation"], "description": "Coordinating timelines, cross-functional dependencies, and budgets.", "difficulty_weight": 1.1},
+
+  {"canonical_name": "Talent Acquisition & Recruiting", "category": "Human Resources", "aliases": ["recruiting", "talent acquisition", "sourcing", "applicant tracking", "ats", "interviewing", "candidate screening"], "description": "Sourcing, screening, and guiding candidates through structured hiring workflows.", "difficulty_weight": 1.1},
+  {"canonical_name": "HRIS & People Analytics", "category": "Human Resources", "aliases": ["hris", "workday", "bamboohr", "people analytics", "retention metrics", "compensation analysis"], "description": "Managing employee systems, attrition metrics, and workforce planning.", "difficulty_weight": 1.2},
+  {"canonical_name": "Employee Relations & HR Compliance", "category": "Human Resources", "aliases": ["employee relations", "onboarding", "performance management", "labor law", "hr policy", "benefits administration"], "description": "Supporting onboarding, coaching managers, and maintaining workplace compliance.", "difficulty_weight": 1.2},
+
+  {"canonical_name": "Supply Chain & Logistics", "category": "Operations & Supply Chain", "aliases": ["supply chain", "logistics", "inventory management", "demand planning", "procurement", "erp", "sap"], "description": "Optimizing sourcing, inventory turns, fulfillment, and vendor networks.", "difficulty_weight": 1.3},
+  {"canonical_name": "Lean & Six Sigma", "category": "Operations & Supply Chain", "aliases": ["lean", "six sigma", "process improvement", "root cause analysis", "kaizen", "sop", "standard operating procedures"], "description": "Eliminating operational bottlenecks and reducing defect or cycle-time variation.", "difficulty_weight": 1.2},
+  {"canonical_name": "Vendor & Contract Management", "category": "Operations & Supply Chain", "aliases": ["vendor management", "procurement negotiation", "sla", "contract management", "rfp"], "description": "Evaluating suppliers, negotiating SLAs, and tracking vendor performance.", "difficulty_weight": 1.1},
+
+  {"canonical_name": "B2B Sales & Pipeline Management", "category": "Sales & Customer Success", "aliases": ["b2b sales", "account executive", "sales pipeline", "cold outreach", "lead qualification", "prospecting", "quota"], "description": "Prospecting, qualifying opportunities, and managing deal cycles to close.", "difficulty_weight": 1.2},
+  {"canonical_name": "Customer Success & Retention", "category": "Sales & Customer Success", "aliases": ["customer success", "account management", "client onboarding", "renewal", "nps", "qbr", "churn reduction"], "description": "Driving customer adoption, executive QBRs, and net dollar retention.", "difficulty_weight": 1.1},
+
+  {"canonical_name": "CAD & Mechanical Design", "category": "Core Engineering", "aliases": ["autocad", "solidworks", "cad", "catia", "fusion 360", "3d modeling", "gd&t", "fea"], "description": "Designing mechanical parts, assemblies, tolerances (GD&T), and engineering drawings.", "difficulty_weight": 1.4},
+  {"canonical_name": "Manufacturing & Quality Engineering", "category": "Core Engineering", "aliases": ["manufacturing", "dfm", "iso 9001", "fmea", "quality assurance", "bill of materials", "bom"], "description": "Design for manufacturability, failure mode analysis (FMEA), and shop-floor quality.", "difficulty_weight": 1.3},
+
+  {"canonical_name": "Healthcare Operations & Compliance", "category": "Healthcare Operations", "aliases": ["ehr", "epic", "hipaa", "clinical operations", "healthcare analytics", "patient flow", "medical billing"], "description": "Improving clinical workflows, EHR reporting, and HIPAA-compliant operations.", "difficulty_weight": 1.3}
 ]

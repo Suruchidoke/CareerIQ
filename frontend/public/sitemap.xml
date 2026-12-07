@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace https://your-vercel-app.vercel.app with your actual deployed URL before submitting to Google Search Console -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://your-vercel-app.vercel.app/</loc>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://your-vercel-app.vercel.app/resumes</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://your-vercel-app.vercel.app/job-match</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://your-vercel-app.vercel.app/skill-gap</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://your-vercel-app.vercel.app/roadmap</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://your-vercel-app.vercel.app/careers</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://your-vercel-app.vercel.app/market</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://your-vercel-app.vercel.app/assessments</loc>
+    <priority>0.7</priority>
+  </url>
+</urlset>

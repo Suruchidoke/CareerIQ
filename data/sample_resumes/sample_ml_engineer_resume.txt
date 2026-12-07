@@ -1,0 +1,21 @@
+ARJUN RAO (SAMPLE RESUME)
+San Jose, CA | arjun.rao.sample@example.com
+
+SUMMARY
+Machine Learning Engineer experienced in training NLP and tabular predictive models with PyTorch and scikit-learn, and serving low-latency inference APIs with FastAPI and Docker on AWS.
+
+EDUCATION
+M.S. in Computer Science (Machine Learning Track), Bayview Institute of Technology (2025)
+
+EXPERIENCE
+ML Engineering Intern, SignalForge AI (2024 - 2025)
+- Built a text classification and RAG retrieval pipeline using PyTorch, Hugging Face Transformers, and FastAPI, improving F1 by 9%.
+- Packaged model inference services in Docker containers deployed to AWS with automated pytest regression checks and MLflow experiment tracking.
+- Engineered SQL and Pandas feature pipelines processing 2M+ daily events.
+
+PROJECTS
+Real-Time Support Ticket Triage System
+- Trained scikit-learn and PyTorch baselines, logged calibration metrics, and served predictions behind a REST API.
+
+SKILLS
+Python, Machine Learning, Deep Learning, PyTorch, scikit-learn, Natural Language Processing, LLMs & RAG, MLOps, FastAPI, Docker, Cloud Platforms (AWS/GCP/Azure), Pandas, NumPy, SQL, Automated Testing, Git

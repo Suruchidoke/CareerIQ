@@ -17,6 +17,7 @@ import {
   X,
 } from "lucide-react";
 import { useAuth } from "../../context/AuthContext";
+import { CREATOR_CONFIG } from "../../config/creator";
 import { Badge } from "../ui/Badge";
 import { Button } from "../ui/Button";
 
@@ -142,6 +143,25 @@ export const AppShell: React.FC<{ children: React.ReactNode }> = ({ children }) 
         </div>
 
         <div className="flex-1 overflow-y-auto">{renderNavLinks()}</div>
+
+        {!collapsed && (
+          <div className="border-t border-slate-100 px-5 py-4 text-xs text-slate-500">
+            Built by <span className="font-semibold text-navy-900">{CREATOR_CONFIG.name}</span>
+            {CREATOR_CONFIG.portfolioUrl && (
+              <>
+                {" · "}
+                <a
+                  href={CREATOR_CONFIG.portfolioUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="font-medium text-[#1D4ED8] hover:underline"
+                >
+                  Portfolio
+                </a>
+              </>
+            )}
+          </div>
+        )}
       </aside>
 
       {/* Mobile Drawer */}

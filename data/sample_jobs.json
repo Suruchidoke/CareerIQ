@@ -11,6 +11,17 @@
     "description": "We are hiring a Junior Data Analyst to support our Merchandising and Growth teams. Responsibilities include writing clean SQL queries (JOINs, CTEs, window functions) in PostgreSQL, cleaning and analyzing customer transaction datasets using Python and Pandas, building weekly KPI dashboards in Tableau or Power BI, and applying Statistics (hypothesis testing and cohort retention) to evaluate promotions. Strong Communication & Storytelling skills and Git familiarity are valued."
   },
   {
+    "id": "sample-pa-01",
+    "title": "Product Analyst — Growth & Retention",
+    "company": "LoopSpace Software (Sample Posting)",
+    "location": "San Francisco, CA / Remote",
+    "experience_level": "1-3 yrs",
+    "salary_note": "$85,000 - $125,000 (Illustrative Sample)",
+    "source": "CareerIQ Sample Job Library",
+    "is_sample": true,
+    "description": "Measure onboarding conversion funnels, Day-7 retention cohorts, and A/B experiments across our SaaS product. Required: SQL, Product Analytics (Amplitude or Mixpanel), Statistics (hypothesis testing and power analysis), Python and Pandas for ad-hoc exploration, Data Visualization, and Communication & Storytelling with Product Managers."
+  },
+  {
     "id": "sample-ds-01",
     "title": "Associate Data Scientist",
     "company": "FinPulse Labs (Sample Posting)",
@@ -33,6 +44,17 @@
     "description": "CloudScale AI is looking for an ML Engineer to productionize NLP and recommendation services. Core requirements: production Python, PyTorch, scikit-learn, Machine Learning, FastAPI for model serving, Docker containerization, MLOps (model monitoring and experiment tracking), Cloud Platforms (AWS/GCP/Azure), Automated Testing with pytest, and Git."
   },
   {
+    "id": "sample-ai-01",
+    "title": "AI / LLM Application Engineer",
+    "company": "DocuVector AI (Sample Posting)",
+    "location": "Remote",
+    "experience_level": "1-4 yrs",
+    "salary_note": "$132,000 - $185,000 (Illustrative Sample)",
+    "source": "CareerIQ Sample Job Library",
+    "is_sample": true,
+    "description": "Build production Retrieval-Augmented Generation (RAG) and document intelligence pipelines. Required skills: Python, LLMs & RAG (LangChain, vector search, evaluation harnesses), Natural Language Processing, FastAPI, PostgreSQL, Docker, Automated Testing with pytest, and Cloud Platforms (AWS/GCP/Azure)."
+  },
+  {
     "id": "sample-ba-01",
     "title": "Business Analyst — Product Operations",
     "company": "BrightPath Health (Sample Posting)",
@@ -41,7 +63,7 @@
     "salary_note": "$70,000 - $95,000 (Illustrative Sample)",
     "source": "CareerIQ Sample Job Library",
     "is_sample": true,
-    "description": "Partner with clinical operations and engineering to define KPIs and streamline patient onboarding. Requirements: Business Analysis (requirements gathering, stakeholder management), advanced Excel (pivot tables, modeling), SQL for ad-hoc extraction, Power BI or Tableau dashboards, Product Analytics (funnel and conversion analysis), and Communication & Storytelling."
+    "description": "Partner with clinical operations and engineering to define KPIs and streamline patient onboarding. Requirements: Business Analysis (requirements gathering, stakeholder management), advanced Excel (pivot tables, modeling), SQL for ad-hoc extraction, Power BI or Tableau dashboards, Product Analytics (funnel and conversion analysis), Agile & Product Delivery, and Communication & Storytelling."
   },
   {
     "id": "sample-de-01",
@@ -52,17 +74,182 @@
     "salary_note": "$115,000 - $155,000 (Illustrative Sample)",
     "source": "CareerIQ Sample Job Library",
     "is_sample": true,
-    "description": "Build reliable data pipelines powering company-wide analytics. Required skills: SQL, Python, ETL & Data Pipelines (Airflow, dbt), Data Warehousing (dimensional modeling, Snowflake or BigQuery), PostgreSQL, Apache Spark / PySpark, Cloud Platforms (AWS/GCP/Azure), Docker, and Git."
+    "description": "Build reliable data pipelines powering company-wide analytics. Required skills: SQL, Python, ETL & Data Pipelines (Airflow), Data Warehousing (dimensional modeling, Snowflake or BigQuery), PostgreSQL, Apache Spark / PySpark, Apache Kafka, Cloud Platforms (AWS/GCP/Azure), Docker, and Git."
+  },
+  {
+    "id": "sample-ae-01",
+    "title": "Analytics Engineer (dbt + SQL)",
+    "company": "MetricForge Cloud (Sample Posting)",
+    "location": "Remote",
+    "experience_level": "1-3 yrs",
+    "salary_note": "$102,000 - $148,000 (Illustrative Sample)",
+    "source": "CareerIQ Sample Job Library",
+    "is_sample": true,
+    "description": "Own modular SQL transformations and semantic KPI models across our cloud data warehouse. Required: SQL, dbt (dbt Core, automated schema tests), Data Warehousing (Snowflake/BigQuery), ETL & Data Pipelines, Git, CI/CD (GitHub Actions), Python, and Looker."
   },
   {
     "id": "sample-swe-01",
-    "title": "Full-Stack Software Developer",
+    "title": "Software Developer (New Grad)",
     "company": "LaunchPad SaaS (Sample Posting)",
     "location": "Remote",
-    "experience_level": "Entry to Mid-Level",
-    "salary_note": "$95,000 - $140,000 (Illustrative Sample)",
+    "experience_level": "Entry-Level (0-2 yrs)",
+    "salary_note": "$95,000 - $132,000 (Illustrative Sample)",
     "source": "CareerIQ Sample Job Library",
     "is_sample": true,
-    "description": "Build modern customer-facing SaaS workflows with TypeScript, React, HTML & CSS, and Python FastAPI APIs backed by PostgreSQL and SQL. Strong habits in Automated Testing (pytest, Jest), Git, System Design, Data Structures & Algorithms, and Docker."
+    "description": "Join our core product engineering team building customer-facing web apps. Skills: TypeScript, React, HTML & CSS, Python and FastAPI APIs backed by PostgreSQL and SQL. Strong fundamentals in Data Structures & Algorithms, Automated Testing (pytest, Jest), Git, and Docker."
+  },
+  {
+    "id": "sample-be-01",
+    "title": "Backend Engineer (Python / PostgreSQL)",
+    "company": "LedgerFlow Payments (Sample Posting)",
+    "location": "Boston, MA / Hybrid",
+    "experience_level": "2-5 yrs",
+    "salary_note": "$115,000 - $165,000 (Illustrative Sample)",
+    "source": "CareerIQ Sample Job Library",
+    "is_sample": true,
+    "description": "Architect reliable financial APIs and background job pipelines. Required: Python, FastAPI or Django, PostgreSQL, SQL, Redis caching, REST & GraphQL APIs, Authentication & Web Security (JWT, OAuth2, RBAC), System Design, Docker, and Automated Testing."
+  },
+  {
+    "id": "sample-fe-01",
+    "title": "Frontend Engineer (React + TypeScript)",
+    "company": "CanvasFlow Studio (Sample Posting)",
+    "location": "Remote",
+    "experience_level": "1-3 yrs",
+    "salary_note": "$94,000 - $142,000 (Illustrative Sample)",
+    "source": "CareerIQ Sample Job Library",
+    "is_sample": true,
+    "description": "Build responsive, accessible SaaS dashboards and interactive design tools. Requirements: TypeScript, JavaScript, React, HTML & CSS (Tailwind CSS), Web Accessibility (WCAG/ARIA), Frontend State & Performance (React Query, Vite), Automated Testing (Vitest/Jest), and Git."
+  },
+  {
+    "id": "sample-fs-01",
+    "title": "Full-Stack Product Engineer",
+    "company": "Veloce Workspaces (Sample Posting)",
+    "location": "Denver, CO / Remote",
+    "experience_level": "2-4 yrs",
+    "salary_note": "$108,000 - $158,000 (Illustrative Sample)",
+    "source": "CareerIQ Sample Job Library",
+    "is_sample": true,
+    "description": "Ship end-to-end features across frontend and backend. Required: TypeScript, React, Python or Node.js & Express, PostgreSQL, REST & GraphQL APIs, Authentication & Web Security, Docker, CI/CD, and Automated Testing."
+  },
+  {
+    "id": "sample-devops-01",
+    "title": "Cloud & DevOps Engineer",
+    "company": "InfraPulse Systems (Sample Posting)",
+    "location": "Remote",
+    "experience_level": "2-5 yrs",
+    "salary_note": "$118,000 - $170,000 (Illustrative Sample)",
+    "source": "CareerIQ Sample Job Library",
+    "is_sample": true,
+    "description": "Automate multi-environment cloud infrastructure and CI/CD pipelines. Required: Cloud Platforms (AWS/GCP/Azure), Docker, Kubernetes, Terraform & IaC, CI/CD (GitHub Actions), Bash & Linux, Observability & Monitoring (Prometheus, Grafana), Python, and Git."
+  },
+  {
+    "id": "sample-qa-01",
+    "title": "QA / Test Automation Engineer",
+    "company": "TrustGrid Security (Sample Posting)",
+    "location": "Atlanta, GA / Hybrid",
+    "experience_level": "1-3 yrs",
+    "salary_note": "$82,000 - $120,000 (Illustrative Sample)",
+    "source": "CareerIQ Sample Job Library",
+    "is_sample": true,
+    "description": "Design automated browser and API regression suites integrated into CI/CD. Requirements: Automated Testing (pytest, Jest), End-to-End QA Automation (Playwright or Cypress), TypeScript, Python, REST & GraphQL APIs, SQL verification, CI/CD, and Git."
+  },
+  {
+    "id": "sample-intern-da",
+    "title": "Data Science & Analytics Summer Intern",
+    "company": "CivicMetrics Lab (Sample Posting)",
+    "location": "Remote / Hybrid",
+    "experience_level": "Internship (Students)",
+    "salary_note": "$28 - $38 / hr (Illustrative Sample)",
+    "source": "CareerIQ Sample Job Library",
+    "is_sample": true,
+    "description": "Open to undergraduate and master's students studying CS, Statistics, or Economics. Work with mentors to clean public datasets using Python, Pandas, and SQL, build clear charts with Data Visualization or Tableau, and apply basic Statistics and Git version control."
+  },
+  {
+    "id": "sample-fin-01",
+    "title": "Financial Analyst (FP&A)",
+    "company": "Summit Consumer Goods (Sample Posting)",
+    "location": "Chicago, IL / Hybrid",
+    "experience_level": "Entry-Level (0-2 yrs)",
+    "salary_note": "$70,000 - $96,000 (Illustrative Sample)",
+    "source": "CareerIQ Sample Job Library",
+    "is_sample": true,
+    "description": "Support quarterly budgeting, variance analysis, and capital planning. Required: Financial Modeling & Valuation (3-statement modeling, DCF), advanced Excel, Budgeting & Variance Analysis, Accounting & GAAP fundamentals, Power BI reporting, and strong Communication & Storytelling."
+  },
+  {
+    "id": "sample-acc-01",
+    "title": "Staff Accountant / Audit Associate",
+    "company": "Grant & Miller LLP (Sample Posting)",
+    "location": "Dallas, TX / Hybrid",
+    "experience_level": "Entry-Level (0-2 yrs)",
+    "salary_note": "$62,000 - $84,000 (Illustrative Sample)",
+    "source": "CareerIQ Sample Job Library",
+    "is_sample": true,
+    "description": "Execute month-end general ledger reconciliations, journal entries, and internal controls testing. Required: Accounting & GAAP, Excel, Budgeting & Variance Analysis, Risk & Compliance (SOX controls), Data Cleaning, and Communication & Storytelling."
+  },
+  {
+    "id": "sample-mkt-01",
+    "title": "Digital Marketing Specialist",
+    "company": "BrightLeaf Wellness (Sample Posting)",
+    "location": "Austin, TX / Remote",
+    "experience_level": "1-3 yrs",
+    "salary_note": "$58,000 - $86,000 (Illustrative Sample)",
+    "source": "CareerIQ Sample Job Library",
+    "is_sample": true,
+    "description": "Own organic search and paid acquisition funnels. Required: SEO & Search Marketing (Google Ads, keyword research), Content & Copywriting, Paid Media & Social Campaigns (Meta Ads, ROAS, CAC), CRM & Lifecycle Automation (HubSpot), Product Analytics (Google Analytics), and Excel."
+  },
+  {
+    "id": "sample-pm-01",
+    "title": "Associate Product Manager",
+    "company": "PulseBoard Inc. (Sample Posting)",
+    "location": "New York, NY / Hybrid",
+    "experience_level": "1-3 yrs",
+    "salary_note": "$95,000 - $132,000 (Illustrative Sample)",
+    "source": "CareerIQ Sample Job Library",
+    "is_sample": true,
+    "description": "Partner with design and engineering to define user stories, conduct customer discovery, and prioritize quarterly roadmaps. Required: Product Management (PRD, GTM), UX Research & Prototyping (Figma, user interviews), Product Analytics, Business Analysis, Agile & Product Delivery, and Communication & Storytelling."
+  },
+  {
+    "id": "sample-hr-01",
+    "title": "HR & Talent Acquisition Coordinator",
+    "company": "HarborHealth Network (Sample Posting)",
+    "location": "Boston, MA / Hybrid",
+    "experience_level": "Entry-Level (0-2 yrs)",
+    "salary_note": "$56,000 - $78,000 (Illustrative Sample)",
+    "source": "CareerIQ Sample Job Library",
+    "is_sample": true,
+    "description": "Coordinate structured hiring workflows, candidate screening, onboarding, and people metrics. Required: Talent Acquisition & Recruiting (ATS, sourcing, interviewing), Employee Relations & HR Compliance, HRIS & People Analytics, Excel, Project Management, and Communication & Storytelling."
+  },
+  {
+    "id": "sample-ops-01",
+    "title": "Operations & Supply Chain Analyst",
+    "company": "Pacific Freight & Retail (Sample Posting)",
+    "location": "Los Angeles, CA / Hybrid",
+    "experience_level": "1-3 yrs",
+    "salary_note": "$66,000 - $96,000 (Illustrative Sample)",
+    "source": "CareerIQ Sample Job Library",
+    "is_sample": true,
+    "description": "Analyze inventory turnover, supplier lead times, and warehouse fulfillment KPIs. Required: Supply Chain & Logistics (demand planning, ERP/SAP), Lean & Six Sigma process improvement, Excel, Vendor & Contract Management, SQL, and Power BI."
+  },
+  {
+    "id": "sample-cs-01",
+    "title": "Customer Success & Account Specialist",
+    "company": "CloudLedger SaaS (Sample Posting)",
+    "location": "Remote",
+    "experience_level": "1-3 yrs",
+    "salary_note": "$60,000 - $92,000 (Illustrative Sample)",
+    "source": "CareerIQ Sample Job Library",
+    "is_sample": true,
+    "description": "Drive client onboarding, executive QBRs, and annual renewals across SMB accounts. Required: Customer Success & Retention (NPS, churn reduction), B2B Sales & Pipeline Management, CRM & Lifecycle Automation (Salesforce, HubSpot), Business Analysis, and Communication & Storytelling."
+  },
+  {
+    "id": "sample-mech-01",
+    "title": "Mechanical / CAD Design Engineer",
+    "company": "AeroMotion Robotics (Sample Posting)",
+    "location": "Detroit, MI / On-site",
+    "experience_level": "Entry to Mid-Level",
+    "salary_note": "$75,000 - $112,000 (Illustrative Sample)",
+    "source": "CareerIQ Sample Job Library",
+    "is_sample": true,
+    "description": "Design precision brackets, housings, and electro-mechanical assemblies. Required: CAD & Mechanical Design (SolidWorks, AutoCAD, GD&T), Manufacturing & Quality Engineering (DFM, FMEA, BOM), Lean & Six Sigma, Project Management, and Excel."
   }
 ]

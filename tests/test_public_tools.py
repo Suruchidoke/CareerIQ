@@ -83,6 +83,36 @@ def test_public_tools_work_without_login(client):
     qs = client.get("/api/assessments/python/questions")
     assert qs.status_code == 200
     answers = {q["id"]: 0 for q in qs.json()}
+    # 6. Multi-sector expanded datasets verification
+    roles = client.get("/api/careers/roles")
+    assert roles.status_code == 200
+    assert len(roles.json()) >= 22
+
+    taxonomy = client.get("/api/skills/taxonomy")
+    assert taxonomy.status_code == 200
+    assert len(taxonomy.json()) >= 85
+
+    categories = client.get("/api/assessments/categories")
+    assert categories.status_code == 200
+    assert len(categories.json()) >= 12
+
+    samples = client.get("/api/public/sample-resumes")
+    assert samples.status_code == 200
+    assert len(samples.json()) == 5
+
+    text_res = client.post(
+        "/api/public/resume-analyze-text",
+        json={
+            "resume_text": samples.json()[3]["text"],
+            "filename": "priya_finance.txt",
+            "target_role": "Financial Analyst",
+        },
+    )
+    assert text_res.status_code == 200
+    assert "Financial Modeling & Valuation" in {
+        s["skill_name"] for s in text_res.json()["extracted_skills"]
+    }
+
     scored = client.post(
         "/api/public/assessments/score",
         json={"category_slug": "python", "answers": answers},
