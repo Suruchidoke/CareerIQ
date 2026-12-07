@@ -18,7 +18,7 @@ services:
           name: careeriq-db
           property: connectionString
       - key: CORS_ORIGINS
-        value: https://your-vercel-app.vercel.app
+        value: https://careeriq-frontend-kohl.vercel.app
 
 databases:
   - name: careeriq-db

@@ -179,5 +179,6 @@ Real user registrations (`is_demo=False`) are stored separately from demo record
 
 ## Author & Copyright
 - **Created by**: **Suruchi Doke**
+- **Live App**: https://careeriq-frontend-kohl.vercel.app
 - **Portfolio**: https://suruchidoke.github.io/portfolio/
 - **License**: All Rights Reserved — see [LICENSE](LICENSE) (proprietary copyright; no copying, modification, or redistribution without written permission)

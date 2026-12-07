@@ -4,5 +4,4 @@ Disallow: /dashboard
 Disallow: /profile
 Disallow: /auth
 
-# Replace with your live Vercel URL after deploying:
-Sitemap: https://your-vercel-app.vercel.app/sitemap.xml
+Sitemap: https://careeriq-frontend-kohl.vercel.app/sitemap.xml
